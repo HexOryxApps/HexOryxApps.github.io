@@ -1,8 +1,8 @@
 ---
-title: HexOryx Apps
+title: Hex Oryx
 ---
 
-# HexOryx Apps
+# Hex Oryx
 
 Simple apps designed with your privacy in mind. Coming soon to the App Store.
 

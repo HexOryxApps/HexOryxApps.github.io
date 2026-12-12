@@ -70,7 +70,7 @@ body:hover .cursor-glow{opacity:1}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04);margin-bottom:26px;backdrop-filter:blur(6px)}
 .pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 12px #3ddc84;animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.35}}
-.wordmark{font-size:clamp(64px,16.5vw,196px);font-weight:900;line-height:.9;letter-spacing:-.045em;margin:0 auto 26px;display:flex;justify-content:center;flex-wrap:wrap;gap:0 .22em}
+.wordmark{font-size:clamp(46px,8.4vw,108px);font-weight:900;line-height:.95;letter-spacing:-.035em;margin:0 auto 22px;display:flex;justify-content:center;flex-wrap:wrap;gap:0 .22em}
 .wordmark .w{display:inline-flex;overflow:hidden;padding-bottom:.06em}
 .wordmark .ch{display:inline-block;background:linear-gradient(120deg,#fff 0%,#fff 35%,#ffd27a 50%,#fff 65%,#fff 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
 .wordmark .w.o .ch{background-image:linear-gradient(120deg,#ffd27a,var(--accent) 30%,var(--accent2) 50%,var(--accent) 70%,#ffd27a);}
@@ -385,11 +385,37 @@ footer .bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12p
 .theme-pb .stat b{background:linear-gradient(120deg,#fff,#4fe0c4);-webkit-background-clip:text;background-clip:text}
 .theme-pb .dark-band{background:linear-gradient(180deg,#0a1840,#050b1f)}
 
+/* ---------- click splash + page transition ---------- */
+.ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.45);transform:scale(0);animation:ripple .7s ease-out forwards}
+@keyframes ripple{to{transform:scale(1);opacity:0}}
+.hexbit{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;pointer-events:none;z-index:400;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c,#f5a524);animation:hexbit .75s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes hexbit{from{transform:translate(var(--x0),var(--y0)) scale(1) rotate(0)}to{transform:translate(var(--x1),var(--y1)) scale(0) rotate(240deg);opacity:.2}}
+.hexring{position:fixed;left:0;top:0;width:70px;height:70px;margin:-35px 0 0 -35px;pointer-events:none;z-index:400;color:var(--c,#f5a524);animation:hexring .6s ease-out forwards}
+.hexring svg,.splash .rings svg{width:100%;height:100%;overflow:visible}
+@keyframes hexring{from{transform:translate(var(--x),var(--y)) scale(.2) rotate(0)}to{transform:translate(var(--x),var(--y)) scale(1.6) rotate(60deg);opacity:0}}
+.splash{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:var(--sc,#06080e);clip-path:circle(0 at var(--sx,50%) var(--sy,50%));pointer-events:none}
+.splash.go{transition:clip-path .75s cubic-bezier(.7,0,.2,1);clip-path:circle(150vmax at var(--sx,50%) var(--sy,50%));pointer-events:auto}
+.splash.cover{clip-path:circle(150vmax at 50% 50%)}
+.splash.open{transition:clip-path .8s cubic-bezier(.7,0,.2,1);clip-path:circle(0 at 50% 50%)}
+.splash .sp{display:flex;flex-direction:column;align-items:center;gap:16px;opacity:0;transform:scale(.6) rotate(-12deg);transition:opacity .35s .3s,transform .6s .25s cubic-bezier(.2,1.4,.4,1)}
+.splash.go .sp,.splash.cover .sp{opacity:1;transform:none}
+.splash.open .sp{opacity:0;transform:scale(1.4);transition:opacity .3s,transform .5s}
+.splash .sp img,.splash .sp svg{width:96px;height:96px;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.splash .sp svg{box-shadow:none}
+.splash .sp b{font-size:22px;font-weight:800;letter-spacing:.02em;color:var(--sf,#fff)}
+.splash .rings{position:absolute;left:50%;top:50%;width:0;height:0}
+.splash .rings i{position:absolute;left:-90px;top:-90px;width:180px;height:180px;color:var(--sf,#fff);opacity:0}
+.splash.go .rings i{animation:spring 1s .3s ease-out forwards}
+.splash.go .rings i:nth-child(2){animation-delay:.45s}
+@keyframes spring{from{transform:scale(.4);opacity:.6}to{transform:scale(2.6) rotate(30deg);opacity:0}}
+
+html.arrive body::before{content:"";position:fixed;inset:0;z-index:499;background:var(--arrive,#06080e)}
+
 /* reduced motion */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .reveal,.js .sw .wd>i,.js .wordmark .ch{opacity:1!important;transform:none!important}
   .js .stage .dev,.js .phone-stack .phone{opacity:1!important}
-  .intro{display:none}
+  .intro,.splash,.hexbit,.hexring,.ripple{display:none!important}
   html{scroll-behavior:auto}
 }

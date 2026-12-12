@@ -127,6 +127,73 @@
 
   if (reduce) return;
 
+  /* ---------- splash: hexagon burst on click + app-coloured page transition ---------- */
+  var LOGO = '<svg viewBox="0 0 32 32"><defs><linearGradient id="slg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#slg)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg>';
+  var HEXO = '<svg viewBox="0 0 100 100"><polygon points="50,3 91,26.5 91,73.5 50,97 9,73.5 9,26.5" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-width="3"/></svg>';
+  var root = (function(){ var l = $('link[rel=stylesheet][href$="assets/site.css"]'); return l ? l.getAttribute('href').replace('assets/site.css','') : ''; })();
+  function target(href){
+    if (/wordwick/.test(href)) return {c:'#2a1d10', f:'#f6efe2', h:'#e8b56a', img:root+'assets/wordwick/icon.png', n:'WordWick'};
+    if (/pocket-buddy/.test(href)) return {c:'#0a1d5c', f:'#eef3ff', h:'#4fe0c4', img:root+'assets/pocket-buddy/icon.png', n:'Pocket Buddy'};
+    return {c:'#06080e', f:'#ffffff', h:'#f5a524', img:null, n:'Hex Oryx'};
+  }
+  function makeSplash(t){
+    var s = document.createElement('div'); s.className = 'splash';
+    s.style.setProperty('--sc', t.c); s.style.setProperty('--sf', t.f);
+    s.innerHTML = '<div class="rings"><i>'+HEXO+'</i><i>'+HEXO+'</i></div><div class="sp">' + (t.img ? '<img src="'+t.img+'" alt="">' : LOGO) + '<b></b></div>';
+    s.querySelector('b').textContent = t.n;
+    document.body.appendChild(s); return s;
+  }
+  function burst(x, y, col){
+    var r = document.createElement('div'); r.className='hexring';
+    r.style.setProperty('--x', x+'px'); r.style.setProperty('--y', y+'px'); r.style.setProperty('--c', col); r.innerHTML = HEXO;
+    document.body.appendChild(r); setTimeout(function(){ r.remove(); }, 700);
+    for (var i=0;i<9;i++){
+      var b = document.createElement('i'), a = Math.random()*Math.PI*2, d = 40 + Math.random()*70;
+      b.className='hexbit'; b.style.setProperty('--c', i%3 ? col : '#ffffff');
+      b.style.setProperty('--x0', x+'px'); b.style.setProperty('--y0', y+'px');
+      b.style.setProperty('--x1', (x+Math.cos(a)*d)+'px'); b.style.setProperty('--y1', (y+Math.sin(a)*d)+'px');
+      b.style.width = b.style.height = (6+Math.random()*9)+'px';
+      document.body.appendChild(b); (function(b){ setTimeout(function(){ b.remove(); }, 800); })(b);
+    }
+  }
+  document.addEventListener('click', function(e){
+    var el = e.target.closest('a,.btn,summary,.app-card');
+    if (!el) return;
+    var x = e.clientX, y = e.clientY;
+    if (!x && !y) { var rr = el.getBoundingClientRect(); x = rr.left+rr.width/2; y = rr.top+rr.height/2; }
+    var href = el.getAttribute && el.getAttribute('href') || '';
+    var t = target(href);
+    var col = getComputedStyle(document.body).getPropertyValue('--t-accent').trim() || '#f5a524';
+    burst(x, y, /wordwick|pocket-buddy/.test(href) ? t.h : col);
+    if (el.classList.contains('btn')) {
+      var rc = el.getBoundingClientRect(), sz = Math.max(rc.width, rc.height)*2.2, rp = document.createElement('span');
+      rp.className='ripple'; rp.style.width = rp.style.height = sz+'px';
+      rp.style.left = (x-rc.left-sz/2)+'px'; rp.style.top = (y-rc.top-sz/2)+'px';
+      el.appendChild(rp); setTimeout(function(){ rp.remove(); }, 700);
+    }
+    /* page transition for links to another page of this site */
+    if (el.tagName !== 'A' || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    if (!href || href.charAt(0)==='#' || /^(mailto:|https?:)/.test(href) || el.target) return;
+    var url = new URL(href, location.href);
+    if (url.pathname === location.pathname) return;
+    e.preventDefault();
+    var s = makeSplash(t);
+    s.style.setProperty('--sx', x+'px'); s.style.setProperty('--sy', y+'px');
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ s.classList.add('go'); }); });
+    try { sessionStorage.setItem('hxo-splash', JSON.stringify({c:t.c, f:t.f, n:t.n, img:t.img ? url.href.split('/apps/')[0] + '/' + t.img.replace(root,'') : null, t:Date.now()})); sessionStorage.setItem('hxo-intro','1'); } catch(err){}
+    setTimeout(function(){ location.href = url.href; }, 820);
+  });
+  /* arriving after a splash: open the curtain */
+  (function(){
+    var d = document.documentElement; if (!d.classList.contains('arrive')) return;
+    var info = null; try { info = JSON.parse(sessionStorage.getItem('hxo-splash')); sessionStorage.removeItem('hxo-splash'); } catch(e){}
+    var t = info || target(location.pathname);
+    var s = makeSplash({c:t.c, f:t.f, img:t.img ? target(location.pathname).img : null, n:t.n});
+    s.classList.add('cover'); d.classList.remove('arrive');
+    setTimeout(function(){ s.classList.remove('cover'); s.classList.add('open'); setTimeout(function(){ s.remove(); }, 900); }, 380);
+  })();
+  window.addEventListener('pageshow', function(e){ if (e.persisted) $$('.splash').forEach(function(s){ s.remove(); }); });
+
   /* mouse parallax for device stages */
   if (fine) {
     $$('.stage,.phone-stack').forEach(function(el){

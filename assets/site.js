@@ -96,12 +96,21 @@
       var items = $$('.tl', tl);
       items.forEach(function(it,i){ it.classList.toggle('lit', p >= (i/(items.length-1))*0.98 - 0.001 && p>0.02); });
     }
+    if (!fine && !reduce) parallax();
     stories.forEach(function(s){
-      if (innerWidth <= 860) return;
       var r = s.getBoundingClientRect(), n = s._steps.length;
       var p = Math.min(Math.max(-r.top/(r.height - innerHeight),0),0.9999);
       var idx = Math.floor(p * n);
       if (idx !== s._idx) setStep(s, idx);
+    });
+  }
+  /* touch screens: drive the floating phones with scroll instead of the mouse */
+  var floats = $$('.stage,.phone-stack');
+  function parallax(){
+    floats.forEach(function(el){
+      var r = el.getBoundingClientRect(), c = (r.top + r.height/2 - innerHeight/2) / innerHeight;
+      c = Math.max(-1.2, Math.min(1.2, c));
+      el.style.setProperty('--my', (c*1.6).toFixed(3)); el.style.setProperty('--mx', (Math.sin(c*2)*.8).toFixed(3));
     });
   }
   function setStep(s, idx){
@@ -217,13 +226,20 @@
     if (g) window.addEventListener('mousemove', function(e){ g.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)'; }, {passive:true});
   }
 
+  if (!fine) {
+    $$('.app-card,.value,.feature,.stat,.rm,.other-app,.store-btn,.btn').forEach(function(el){
+      el.addEventListener('touchstart', function(){ el.classList.add('tap'); }, {passive:true});
+      ['touchend','touchcancel','touchmove'].forEach(function(ev){ el.addEventListener(ev, function(){ el.classList.remove('tap'); }, {passive:true}); });
+    });
+  }
+
   /* hero hexagon particle field */
   var cv = $('#field');
   if (cv) {
     var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio||1, 2), W, H, pts = [], mouse = {x:-999,y:-999}, run = true;
     function size(){
       W = cv.clientWidth; H = cv.clientHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
-      var n = Math.round(Math.min(70, W*H/16000)); pts = [];
+      var n = Math.round(Math.max(fine ? 24 : 38, Math.min(70, W*H/16000))); pts = [];
       for (var i=0;i<n;i++) pts.push({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35, s:3+Math.random()*6, r:Math.random()*Math.PI, vr:(Math.random()-.5)*.01, c:Math.random()<.6 ? '245,165,36' : '90,140,255'});
     }
     function hex(x,y,s,r){
@@ -251,6 +267,8 @@
     size(); window.addEventListener('resize', size);
     cv.parentNode.addEventListener('mousemove', function(e){ var r = cv.getBoundingClientRect(); mouse.x = e.clientX-r.left; mouse.y = e.clientY-r.top; });
     cv.parentNode.addEventListener('mouseleave', function(){ mouse.x = mouse.y = -999; });
+    cv.parentNode.addEventListener('touchmove', function(e){ var r = cv.getBoundingClientRect(), t = e.touches[0]; mouse.x = t.clientX-r.left; mouse.y = t.clientY-r.top; }, {passive:true});
+    cv.parentNode.addEventListener('touchend', function(){ setTimeout(function(){ mouse.x = mouse.y = -999; }, 600); }, {passive:true});
     new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !run){ run = true; requestAnimationFrame(frame); } else if (!v) run = false; }).observe(cv);
     requestAnimationFrame(frame);
   }

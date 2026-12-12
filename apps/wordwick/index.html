@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WordWick · Hex Oryx</title>
+<title>WordWick · Vocabulary app for iPhone, iPad and Apple Watch · Hex Oryx</title>
 <meta name="description" content="Discover a fresh, uncommon word every time you open the app, with clear meanings, real examples, origins and connections. Practise with quizzes, keep your streak alive, and carry your words on your wrist.">
-<meta property="og:title" content="WordWick · Hex Oryx">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WordWick · Vocabulary app for iPhone, iPad and Apple Watch · Hex Oryx">
 <meta property="og:description" content="Discover a fresh, uncommon word every time you open the app, with clear meanings, real examples, origins and connections. Practise with quizzes, keep your streak alive, and carry your words on your wrist.">
-<meta name="theme-color" content="#07090f">
-<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23lg)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
+<meta property="og:url" content="https://hexoryxapps.github.io/apps/wordwick/">
+<meta name="theme-color" content="#06080e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23g)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body class="theme-ww">
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
 <nav class="nav"><div class="wrap">
-  <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lg)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
+  <a class="brand" href="../../index.html" aria-label="Hex Oryx home"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgn)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
   <ul>
     <li><a href="../../index.html#apps">Apps</a></li>
     <li class="hide-sm"><a href="../../index.html#about">About</a></li>
+    <li class="hide-sm"><a href="../../index.html#faq">FAQ</a></li>
     <li><a href="../../index.html#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -25,66 +30,87 @@
 <header class="app-hero">
   <div class="glow a"></div><div class="glow b"></div>
   <div class="wrap">
-    <div class="reveal">
-      <a class="crumb" href="../../index.html#apps">← All apps</a>
-      <img class="icon" src="../../assets/wordwick/icon.png" alt="WordWick app icon">
-      <h1 class="serif">WordWick</h1>
-      <div class="subtitle">Grow your vocabulary, one remarkable word at a time.</div>
-      <p class="desc">Discover a fresh, uncommon word every time you open the app, with clear meanings, real examples, origins and connections. Practise with quizzes, keep your streak alive, and carry your words on your wrist.</p>
-      <div class="platforms"><span>iPhone</span><span>iPad</span><span>Apple Watch</span><span>Widgets</span></div>
-      <div class="cta" style="justify-content:flex-start">
-        <span class="btn btn-primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg> Coming soon to the App Store</span>
+    <div>
+      <a class="crumb reveal" href="../../index.html#apps">← All apps</a>
+      <img class="icon reveal zoom" src="../../assets/wordwick/icon.png" alt="WordWick app icon">
+      <h1 class="serif sw">WordWick</h1>
+      <div class="subtitle reveal">Grow your vocabulary, one remarkable word at a time.</div>
+      <p class="desc reveal">Discover a fresh, uncommon word every time you open the app, with clear meanings, real examples, origins and connections. Practise with quizzes, keep your streak alive, and carry your words on your wrist.</p>
+      <div class="platforms reveal"><span>iPhone</span><span>iPad</span><span>Apple Watch</span><span>Widgets</span><span>Dark mode</span></div>
+      <div class="cta reveal" style="justify-content:flex-start">
+        <span class="btn btn-primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg> Coming soon to the App Store</span>
         <a class="btn btn-ghost" href="#features">See features</a>
       </div>
     </div>
-    <div class="phone-stack reveal"><div class="phone p1"><img src="../../assets/wordwick/01-word-feed.webp" alt=""></div><div class="phone p2"><img src="../../assets/wordwick/02-word-details.webp" alt=""></div></div>
+    <div class="phone-stack" aria-hidden="true"><div class="phone p1"><img src="../../assets/wordwick/01-word-feed.webp" alt=""></div><div class="phone p2"><img src="../../assets/wordwick/02-word-details.webp" alt=""></div></div>
   </div>
 </header>
 
+<section style="padding:0 0 40px"><div class="wrap"><div class="facts reveal"><div><small>Category</small><b>Education</b></div><div><small>Platforms</small><b>iPhone · iPad · Watch</b></div><div><small>Account</small><b>Not needed</b></div><div><small>Availability</small><b>Coming soon</b></div></div></div></section>
+
 <section id="features"><div class="wrap">
-  <div class="reveal"><div class="eyebrow">Features</div><h2 class="section-title serif">Everything you need. Nothing you don't.</h2></div>
-  <div class="features"><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Remarkable words</h3><p>A steady stream of uncommon, useful words, chosen for your level and the topics you love.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><h3>Rich word details</h3><p>Meaning, example sentence, synonyms, similar words and the story behind each word.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Quizzes and practice</h3><p>Test yourself with quick quizzes and practice sessions that make new words stick.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Streaks and goals</h3><p>Set a learning goal, build a daily streak and earn awards as your vocabulary grows.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div><h3>Daily reminders</h3><p>A gentle word of the day on your Lock Screen, at the time that suits you.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></div><h3>Hear it spoken</h3><p>Tap to hear any word pronounced, using the voices on your device.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"/></svg></div><h3>Apple Watch</h3><p>Glance at new words on your wrist, wherever you are.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3>Favourites and topics</h3><p>Save the words you love and explore topics that interest you.</p></div></div>
+  <div class="center"><div class="eyebrow reveal">Features</div><h2 class="section-title serif sw">Everything you need. Nothing you don’t.</h2><p class="section-sub reveal">Built to make learning new words feel like a small daily pleasure, not homework.</p></div>
+  <div class="features" data-stagger><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Remarkable words</h3><p>A steady stream of uncommon, useful words, chosen for your level and the topics you love.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><h3>Rich word details</h3><p>Meaning, example sentence, synonyms, similar words and the story behind each word.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><h3>Quizzes and practice</h3><p>Test yourself with quick quizzes and practice sessions that make new words stick.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Streaks and goals</h3><p>Set a learning goal, build a daily streak and earn awards as your vocabulary grows.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div><h3>Daily reminders</h3><p>A gentle word of the day on your Lock Screen, at the time that suits you.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></div><h3>Hear it spoken</h3><p>Tap to hear any word pronounced, using the voices on your device.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.01-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.35a2 2 0 0 1 2 1.82l.35 3.83"/></svg></div><h3>Apple Watch</h3><p>Glance at new words on your wrist, wherever you are.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3>Favourites and topics</h3><p>Save the words you love and explore topics that interest you.</p></div></div>
+  
 </div></section>
 
-<section class="dark-band"><div class="wrap">
-  <div class="reveal"><div class="eyebrow">Take a look</div><h2 class="section-title serif">Designed to feel effortless.</h2><p class="section-sub" style="color:var(--t-muted)">Swipe through to see WordWick in action.</p></div>
-  <div class="gallery framed"><figure><img src="../../assets/wordwick/01-word-feed.webp" alt="Fresh words, every time" loading="lazy"><figcaption>Fresh words, every time</figcaption></figure><figure><img src="../../assets/wordwick/02-word-details.webp" alt="Meanings, examples and origins" loading="lazy"><figcaption>Meanings, examples and origins</figcaption></figure><figure><img src="../../assets/wordwick/03-topics.webp" alt="Explore topics you love" loading="lazy"><figcaption>Explore topics you love</figcaption></figure><figure><img src="../../assets/wordwick/04-quiz-question.webp" alt="Quick quizzes" loading="lazy"><figcaption>Quick quizzes</figcaption></figure><figure><img src="../../assets/wordwick/05-streak.webp" alt="Build your streak" loading="lazy"><figcaption>Build your streak</figcaption></figure><figure><img src="../../assets/wordwick/06-dark-theme-feed.webp" alt="Beautiful in dark mode" loading="lazy"><figcaption>Beautiful in dark mode</figcaption></figure></div>
+<section class="story" style="padding:0" aria-label="WordWick tour">
+  <div class="pin"><div class="wrap">
+    <div><div class="steps"><div class="step" data-bg="#f6efe2" data-fg="#2c1d0e" data-ring="rgba(232,181,106,.55)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Fresh words, every time.</h3><p>Open WordWick and a new, uncommon word is waiting, matched to your level.</p><img class="step-img" src="../../assets/wordwick/01-word-feed.webp" alt="Fresh words, every time." loading="lazy"></div><div class="step" data-bg="#f1e4cc" data-fg="#2c1d0e" data-ring="rgba(200,140,60,.5)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Meanings, examples and origins.</h3><p>Understand each word fully, with a clear definition, a real example and the story of where it came from.</p><img class="step-img" src="../../assets/wordwick/02-word-details.webp" alt="Meanings, examples and origins." loading="lazy"></div><div class="step" data-bg="#f6efe2" data-fg="#2c1d0e" data-ring="rgba(232,181,106,.55)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Explore the topics you love.</h3><p>Pick the subjects that interest you, and WordWick shapes your words around them.</p><img class="step-img" src="../../assets/wordwick/03-topics.webp" alt="Explore the topics you love." loading="lazy"></div><div class="step" data-bg="#efe0c4" data-fg="#2c1d0e" data-ring="rgba(200,140,60,.5)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Quick quizzes that make words stick.</h3><p>Short, satisfying practice sessions turn new words into words you actually use.</p><img class="step-img" src="../../assets/wordwick/04-quiz-question.webp" alt="Quick quizzes that make words stick." loading="lazy"></div><div class="step" data-bg="#f6efe2" data-fg="#2c1d0e" data-ring="rgba(255,170,60,.5)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Build a streak worth keeping.</h3><p>Set a goal, keep your daily streak alive and collect awards as you grow.</p><img class="step-img" src="../../assets/wordwick/05-streak.webp" alt="Build a streak worth keeping." loading="lazy"></div><div class="step" data-bg="#1f160c" data-fg="#f6efe2" data-ring="rgba(232,181,106,.35)"><div class="app-chip"><img src="../../assets/wordwick/icon.png" alt="">WordWick</div><h3>Beautiful, day or night.</h3><p>A warm, readable design in light mode, and an elegant dark theme for evenings.</p><img class="step-img" src="../../assets/wordwick/06-dark-theme-feed.webp" alt="Beautiful, day or night." loading="lazy"></div></div><div class="dots" aria-hidden="true"></div></div>
+    <div class="device-col"><div class="device"><div class="ring"></div><div class="screen"><img src="../../assets/wordwick/01-word-feed.webp" alt="Fresh words, every time." loading="lazy"><img src="../../assets/wordwick/02-word-details.webp" alt="Meanings, examples and origins." loading="lazy"><img src="../../assets/wordwick/03-topics.webp" alt="Explore the topics you love." loading="lazy"><img src="../../assets/wordwick/04-quiz-question.webp" alt="Quick quizzes that make words stick." loading="lazy"><img src="../../assets/wordwick/05-streak.webp" alt="Build a streak worth keeping." loading="lazy"><img src="../../assets/wordwick/06-dark-theme-feed.webp" alt="Beautiful, day or night." loading="lazy"></div></div></div>
+  </div></div>
+</section>
+
+<section><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">Inside WordWick</div><h2 class="section-title serif sw">A library that grows with you.</h2></div>
+  <div class="stats" data-stagger><div class="stat reveal"><b data-count="10131" data-suffix="">10,131</b><span>Words to discover</span></div><div class="stat reveal"><b data-count="6" data-suffix="">6</b><span>Levels, from A1 to C2</span></div><div class="stat reveal"><b data-count="4700" data-suffix="+">4,700+</b><span>Word origin stories</span></div><div class="stat reveal"><b data-count="0" data-suffix="">0</b><span>Ads or trackers</span></div></div>
+  <div class="center" style="margin-top:44px"><p class="section-sub reveal" style="margin:0 auto">Words are graded on the CEFR scale used by language teachers worldwide, so you always learn at the right level.</p><div class="levels reveal" style="justify-content:center" data-stagger><span>A1<small>Beginner</small></span><span>A2<small>Beginner</small></span><span>B1<small>Intermediate</small></span><span>B2<small>Intermediate</small></span><span>C1<small>Advanced</small></span><span>C2<small>Advanced</small></span></div></div>
 </div></section>
 
 <section><div class="wrap split">
-  <div class="reveal" style="display:flex;justify-content:center"><img src="../../assets/wordwick/watch.webp" alt="WordWick on Apple Watch" style="width:240px;border-radius:52px;border:10px solid #111;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)"></div>
-  <div class="reveal"><div class="eyebrow">Apple Watch and widgets</div><h2 class="section-title serif">A new word, wherever you look.</h2><p class="section-sub">Learn on your wrist with the Apple Watch app, or add WordWick widgets to your Home Screen and Lock Screen for a word at a glance.</p></div>
+  <div class="reveal left" style="display:flex;justify-content:center"><img class="watch-img" src="../../assets/wordwick/watch.webp" alt="WordWick on Apple Watch"></div>
+  <div><div class="eyebrow reveal">Apple Watch and widgets</div><h2 class="section-title serif sw">A new word, wherever you look.</h2><p class="section-sub reveal">Learn on your wrist with the Apple Watch app, or add WordWick widgets to your Home Screen and Lock Screen for a word at a glance.</p></div>
 </div></section>
 
 <section><div class="wrap split">
-  <div class="reveal">
-    <div class="eyebrow">Privacy</div>
-    <h2 class="section-title serif">Your words stay yours.</h2>
-    <p class="section-sub">WordWick has no accounts, no servers and no tracking. Everything you save stays on your device.</p>
-    <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>No sign-up or account needed</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>No ads and no third-party analytics</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>Your profile and saved words stay on your device</span></li></ul>
+  <div>
+    <div class="eyebrow reveal">Privacy</div>
+    <h2 class="section-title serif sw">Your words stay yours.</h2>
+    <p class="section-sub reveal">WordWick has no accounts, no servers and no tracking. Everything you save stays on your device.</p>
+    <ul class="checks reveal"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>No sign-up or account needed</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>No ads and no third-party analytics</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>Your profile and saved words stay on your device</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>Works fully offline</span></li></ul>
   </div>
-  <div class="panel reveal">
-    <h3 style="font-size:22px;margin-bottom:8px">Help and information</h3>
+  <div class="panel reveal right">
+    <h3 style="font-size:24px;margin-bottom:8px">Help and information</h3>
     <p style="color:var(--t-muted)">Read how WordWick handles your data, find answers to common questions, or contact us directly.</p>
     <div class="info-links">
       <a class="btn btn-ghost" href="https://hexoryxapps.github.io/wordwick/privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Privacy Policy</a>
       <a class="btn btn-ghost" href="https://hexoryxapps.github.io/wordwick/support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Support</a>
-      <a class="btn btn-ghost" href="mailto:hexoryxapps.support@gmail.com?subject=WordWick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email us</a>
+      <a class="btn btn-ghost" href="mailto:hexoryxapps.support@gmail.com?subject=WordWick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email us</a>
     </div>
   </div>
 </div></section>
+
+<section class="dark-band"><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">FAQ</div><h2 class="section-title serif sw">Good to know.</h2></div>
+  <div class="faq" data-stagger><details class="reveal"><summary>How do I set daily reminders?</summary><div class="ans">Open Settings, turn on <b>Daily Reminders</b>, then choose <b>Set reminders</b>.</div></details><details class="reveal"><summary>Reminders are not arriving. What should I check?</summary><div class="ans">Allow notifications for WordWick in your device settings, and check whether a Focus mode is silencing them.</div></details><details class="reveal"><summary>How do I change the voice or colours?</summary><div class="ans">Open Settings, then choose <b>Voice</b> or <b>Theme</b>.</div></details><details class="reveal"><summary>How do I add a widget?</summary><div class="ans">Touch and hold your Home Screen, tap <b>Edit</b>, then <b>Add Widget</b> and search for WordWick.</div></details><details class="reveal"><summary>Can I retake the level test?</summary><div class="ans">Yes. Open Settings and choose <b>Retake the level test</b>.</div></details><details class="reveal"><summary>When does a day count towards my streak?</summary><div class="ans">After you keep the app open for three minutes in one stretch.</div></details><details class="reveal"><summary>How do I delete all my data?</summary><div class="ans">Delete the app from your devices. Everything WordWick stores lives on your device, so it goes with the app.</div></details></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="center" style="margin-bottom:34px"><div class="eyebrow reveal">Also from Hex Oryx</div></div>
+  <a class="other-app reveal" href="../../apps/pocket-buddy/index.html" style="max-width:720px;margin:0 auto"><img src="../../assets/pocket-buddy/icon.png" alt=""><div><h4>Pocket Buddy</h4><p>Your pocket money manager: wallets, budgets and goals, private by design.</p></div><span class="go">→</span></a>
+</div></section>
 <footer><div class="wrap">
-  <div>© <span class="yr">2026</span> Hex Oryx. Independent apps for Apple devices.</div>
-  <div class="links">
-    <a href="../../apps/wordwick/index.html">WordWick</a>
-    <a href="../../apps/pocket-buddy/index.html">Pocket Buddy</a>
-    <a href="mailto:hexoryxapps.support@gmail.com">Contact</a>
+  <div class="cols">
+    <div>
+      <a class="brand" href="../../index.html"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgf)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
+      <p style="max-width:300px">An independent studio crafting simple, private apps for iPhone, iPad and Apple Watch.</p>
+    </div>
+    <div><h5>Apps</h5><ul><li><a href="../../apps/wordwick/index.html">WordWick</a></li><li><a href="../../apps/pocket-buddy/index.html">Pocket Buddy</a></li></ul></div>
+    <div><h5>Support</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/support">WordWick support</a></li><li><a href="https://hexoryxapps.github.io/pocket-buddy/support">Pocket Buddy support</a></li><li><a href="mailto:hexoryxapps.support@gmail.com">Email us</a></li></ul></div>
+    <div><h5>Privacy</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/privacy">WordWick privacy</a></li><li><a href="https://hexoryxapps.github.io/pocket-buddy/privacy">Pocket Buddy privacy</a></li></ul></div>
   </div>
+  <div class="bottom"><div>© <span class="yr">2026</span> Hex Oryx. All rights reserved.</div><div>Made with care for Apple devices.</div></div>
 </div></footer>
-<script>
-document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

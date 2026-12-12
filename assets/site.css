@@ -385,6 +385,15 @@ footer .bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12p
 .theme-pb .stat b{background:linear-gradient(120deg,#fff,#4fe0c4);-webkit-background-clip:text;background-clip:text}
 .theme-pb .dark-band{background:linear-gradient(180deg,#0a1840,#050b1f)}
 
+/* App Store button */
+.store-btn{display:inline-flex;align-items:center;gap:10px;padding:9px 20px 9px 16px;border-radius:14px;background:#000;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.28);transition:transform .25s var(--ease),box-shadow .25s;position:relative;overflow:hidden;line-height:1.1}
+.store-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(0,0,0,.7)}
+.store-btn svg{width:26px;height:26px}
+.store-btn span{display:flex;flex-direction:column;font-size:19px;font-weight:600;letter-spacing:-.01em;text-align:left}
+.store-btn small{font-size:11px;font-weight:500;letter-spacing:.01em}
+.store-btn.sm{padding:7px 16px 7px 12px;border-radius:12px}.store-btn.sm span{font-size:16px}.store-btn.sm svg{width:22px;height:22px}
+.badge.live i{background:#3ddc84;box-shadow:0 0 10px #3ddc84}
+
 /* ---------- click splash + page transition ---------- */
 .ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.45);transform:scale(0);animation:ripple .7s ease-out forwards}
 @keyframes ripple{to{transform:scale(1);opacity:0}}

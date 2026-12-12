@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Buddy: Money Manager · Hex Oryx</title>
+<title>Pocket Buddy: Money Manager for iPhone and iPad · Hex Oryx</title>
 <meta name="description" content="Your pocket finance manager. Simple enough for every day, powerful enough to run your whole financial picture, from wallets and budgets to savings goals, gold and silver.">
-<meta property="og:title" content="Pocket Buddy: Money Manager · Hex Oryx">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pocket Buddy: Money Manager for iPhone and iPad · Hex Oryx">
 <meta property="og:description" content="Your pocket finance manager. Simple enough for every day, powerful enough to run your whole financial picture, from wallets and budgets to savings goals, gold and silver.">
-<meta name="theme-color" content="#07090f">
-<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23lg)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
-<script>document.documentElement.classList.add("js")</script>
+<meta property="og:url" content="https://hexoryxapps.github.io/apps/pocket-buddy/">
+<meta name="theme-color" content="#06080e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23g)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
+<script>(function(d){d.classList.add("js");try{var s=JSON.parse(sessionStorage.getItem("hxo-splash")||"null");if(s&&Date.now()-s.t<4000){d.classList.add("arrive");d.style.setProperty("--arrive",s.c)}}catch(e){}})(document.documentElement)</script>
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body class="theme-pb">
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
 <nav class="nav"><div class="wrap">
-  <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lg)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
+  <a class="brand" href="../../index.html" aria-label="Hex Oryx home"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgn)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
   <ul>
     <li><a href="../../index.html#apps">Apps</a></li>
     <li class="hide-sm"><a href="../../index.html#about">About</a></li>
+    <li class="hide-sm"><a href="../../index.html#faq">FAQ</a></li>
     <li><a href="../../index.html#contact">Contact</a></li>
   </ul>
 </div></nav>
@@ -25,63 +30,84 @@
 <header class="app-hero">
   <div class="glow a"></div><div class="glow b"></div>
   <div class="wrap">
-    <div class="reveal">
-      <a class="crumb" href="../../index.html#apps">← All apps</a>
-      <img class="icon" src="../../assets/pocket-buddy/icon.png" alt="Pocket Buddy app icon">
-      <h1 class="serif">Pocket Buddy</h1>
-      <div class="subtitle">Budgets, goals and wallets.</div>
-      <p class="desc">Your pocket finance manager. Simple enough for every day, powerful enough to run your whole financial picture, from wallets and budgets to savings goals, gold and silver.</p>
-      <div class="platforms"><span>iPhone</span><span>iPad</span><span>Widgets</span><span>iCloud sync</span></div>
-      <div class="cta" style="justify-content:flex-start">
-        <span class="btn btn-primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg> Coming soon to the App Store</span>
+    <div>
+      <a class="crumb reveal" href="../../index.html#apps">← All apps</a>
+      <img class="icon reveal zoom" src="../../assets/pocket-buddy/icon.png" alt="Pocket Buddy app icon">
+      <h1 class="serif sw">Pocket Buddy</h1>
+      <div class="subtitle reveal">Budgets, goals and wallets.</div>
+      <p class="desc reveal">Your pocket finance manager. Simple enough for every day, powerful enough to run your whole financial picture, from wallets and budgets to savings goals, gold and silver.</p>
+      <div class="platforms reveal"><span>iPhone</span><span>iPad</span><span>Widgets</span><span>iCloud sync</span><span>Face ID</span></div>
+      <div class="cta reveal" style="justify-content:flex-start">
+        <span class="btn btn-primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg> Coming soon to the App Store</span>
         <a class="btn btn-ghost" href="#features">See features</a>
       </div>
     </div>
-    <div class="phone-stack reveal"><img class="shot-plain p1" src="../../assets/pocket-buddy/01-dashboard.webp" alt=""><img class="shot-plain p2" src="../../assets/pocket-buddy/03-wallets.webp" alt=""></div>
+    <div class="phone-stack" aria-hidden="true"><div class="phone p1"><img src="../../assets/pocket-buddy/01-dashboard.webp" alt=""></div><div class="phone p2"><img src="../../assets/pocket-buddy/03-wallets.webp" alt=""></div></div>
   </div>
 </header>
 
+<section style="padding:0 0 40px"><div class="wrap"><div class="facts reveal"><div><small>Category</small><b>Finance</b></div><div><small>Platforms</small><b>iPhone · iPad</b></div><div><small>Account</small><b>Not needed</b></div><div><small>Availability</small><b>Coming soon</b></div></div></div></section>
+
 <section id="features"><div class="wrap">
-  <div class="reveal"><div class="eyebrow">Features</div><h2 class="section-title serif">Everything you need. Nothing you don't.</h2></div>
-  <div class="features"><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></div><h3>Wallets and net worth</h3><p>Bank accounts, cash, cards, loans and investments, plus gold and silver by gram and karat.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Multi-currency</h3><p>Up to three currencies with automatic exchange-rate updates, or your own rates.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div><h3>Records made easy</h3><p>Add income and expenses in seconds, with repeating records for rent, salary and subscriptions.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><h3>Receipt scanning</h3><p>Scan or attach receipts to keep proof with every record.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></div><h3>Budgets and goals</h3><p>Budgets for a week, month, trip or event, and savings goals with monthly targets.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3>Insights</h3><p>Month in Review, calendar view, reports and charts show where your money goes.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>App Lock</h3><p>Protect your finances with Face ID, Touch ID or a passcode.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3>Export and backup</h3><p>Export to CSV, plus full backup and restore whenever you need it.</p></div></div>
+  <div class="center"><div class="eyebrow reveal">Features</div><h2 class="section-title serif sw">Everything you need. Nothing you don’t.</h2><p class="section-sub reveal">From a quick coffee to your full net worth, Pocket Buddy keeps every number in its place.</p></div>
+  <div class="features" data-stagger><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></div><h3>Wallets and net worth</h3><p>Bank accounts, cash, cards, loans and investments, plus gold and silver by gram and karat.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Multi-currency</h3><p>Up to three currencies with automatic exchange-rate updates, or your own rates.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div><h3>Records made easy</h3><p>Add income and expenses in seconds, with repeating records for rent, salary and subscriptions.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div><h3>Receipt scanning</h3><p>Scan or attach receipts to keep proof with every record.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg></div><h3>Budgets and goals</h3><p>Budgets for a week, month, trip or event, and savings goals with monthly targets.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3>Insights</h3><p>Month in Review, calendar view, reports and charts show where your money goes.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>App Lock</h3><p>Protect your finances with Face ID, Touch ID or a passcode.</p></div><div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3>Export and backup</h3><p>Export to CSV, plus full backup and restore whenever you need it.</p></div></div>
+  <div class="center" style="margin-top:50px"><p class="reveal" style="color:var(--t-muted);margin-bottom:16px;font-weight:600">And much more</p><div class="levels reveal" style="justify-content:center"><span style="font-weight:600">Money lent and borrowed</span><span style="font-weight:600">Built-in calculator</span><span style="font-weight:600">Custom categories and groups</span><span style="font-weight:600">Calendar view</span><span style="font-weight:600">Home and Lock Screen widgets</span><span style="font-weight:600">Theme colours</span><span style="font-weight:600">Adjustable text size</span><span style="font-weight:600">Light and dark mode</span></div></div>
 </div></section>
 
-<section class="dark-band"><div class="wrap">
-  <div class="reveal"><div class="eyebrow">Take a look</div><h2 class="section-title serif">Designed to feel effortless.</h2><p class="section-sub" style="color:var(--t-muted)">Swipe through to see Pocket Buddy in action.</p></div>
-  <div class="gallery"><figure><img src="../../assets/pocket-buddy/01-dashboard.webp" alt="Your money at a glance" loading="lazy"><figcaption>Your money at a glance</figcaption></figure><figure><img src="../../assets/pocket-buddy/02-month-in-review.webp" alt="Month in Review" loading="lazy"><figcaption>Month in Review</figcaption></figure><figure><img src="../../assets/pocket-buddy/03-wallets.webp" alt="Every wallet in one place" loading="lazy"><figcaption>Every wallet in one place</figcaption></figure><figure><img src="../../assets/pocket-buddy/04-budgets.webp" alt="Budgets that keep you on track" loading="lazy"><figcaption>Budgets that keep you on track</figcaption></figure><figure><img src="../../assets/pocket-buddy/05-reports.webp" alt="Clear reports" loading="lazy"><figcaption>Clear reports</figcaption></figure><figure><img src="../../assets/pocket-buddy/06-assets.webp" alt="Gold, silver and assets" loading="lazy"><figcaption>Gold, silver and assets</figcaption></figure></div>
+<section class="story" style="padding:0" aria-label="Pocket Buddy tour">
+  <div class="pin"><div class="wrap">
+    <div><div class="steps"><div class="step" data-bg="#050b1f" data-fg="#eef3ff" data-ring="rgba(79,224,196,.45)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Your money at a glance.</h3><p>Net worth, balances and recent activity, all on one calm, clear screen.</p><img class="step-img" src="../../assets/pocket-buddy/01-dashboard.webp" alt="Your money at a glance." loading="lazy"></div><div class="step" data-bg="#08163c" data-fg="#eef3ff" data-ring="rgba(31,91,255,.55)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Month in Review.</h3><p>See spending against last month, projected spending and your top categories.</p><img class="step-img" src="../../assets/pocket-buddy/02-month-in-review.webp" alt="Month in Review." loading="lazy"></div><div class="step" data-bg="#050b1f" data-fg="#eef3ff" data-ring="rgba(79,224,196,.45)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Every wallet in one place.</h3><p>Bank accounts, cards, cash, loans and investments, in up to three currencies.</p><img class="step-img" src="../../assets/pocket-buddy/03-wallets.webp" alt="Every wallet in one place." loading="lazy"></div><div class="step" data-bg="#08163c" data-fg="#eef3ff" data-ring="rgba(255,209,102,.4)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Budgets that keep you on track.</h3><p>Plan for a day, a week, a month, a trip or an event, and see at a glance how you’re doing.</p><img class="step-img" src="../../assets/pocket-buddy/04-budgets.webp" alt="Budgets that keep you on track." loading="lazy"></div><div class="step" data-bg="#050b1f" data-fg="#eef3ff" data-ring="rgba(31,91,255,.55)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Clear reports and charts.</h3><p>Breakdowns and trends show exactly where your money goes.</p><img class="step-img" src="../../assets/pocket-buddy/05-reports.webp" alt="Clear reports and charts." loading="lazy"></div><div class="step" data-bg="#0b1a3a" data-fg="#eef3ff" data-ring="rgba(255,209,102,.45)"><div class="app-chip"><img src="../../assets/pocket-buddy/icon.png" alt="">Pocket Buddy</div><h3>Gold, silver and assets.</h3><p>Track precious metals by gram and karat alongside everything else you own.</p><img class="step-img" src="../../assets/pocket-buddy/06-assets.webp" alt="Gold, silver and assets." loading="lazy"></div></div><div class="dots" aria-hidden="true"></div></div>
+    <div class="device-col"><div class="device"><div class="ring"></div><div class="screen"><img src="../../assets/pocket-buddy/01-dashboard.webp" alt="Your money at a glance." loading="lazy"><img src="../../assets/pocket-buddy/02-month-in-review.webp" alt="Month in Review." loading="lazy"><img src="../../assets/pocket-buddy/03-wallets.webp" alt="Every wallet in one place." loading="lazy"><img src="../../assets/pocket-buddy/04-budgets.webp" alt="Budgets that keep you on track." loading="lazy"><img src="../../assets/pocket-buddy/05-reports.webp" alt="Clear reports and charts." loading="lazy"><img src="../../assets/pocket-buddy/06-assets.webp" alt="Gold, silver and assets." loading="lazy"></div></div></div>
+  </div></div>
+</section>
+
+<section><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">Built for real life</div><h2 class="section-title serif sw">Your whole financial picture.</h2></div>
+  <div class="stats" data-stagger><div class="stat reveal"><b data-count="3" data-suffix="">3</b><span>Currencies side by side</span></div><div class="stat reveal"><b data-count="0" data-suffix="">0</b><span>Bank logins needed</span></div><div class="stat reveal"><b data-count="0" data-suffix="">0</b><span>Ads or trackers</span></div><div class="stat reveal"><b data-count="100" data-suffix="%">100%</b><span>Your data, under your control</span></div></div>
+  
 </div></section>
 
 
 
 <section><div class="wrap split">
-  <div class="reveal">
-    <div class="eyebrow">Privacy</div>
-    <h2 class="section-title serif">Your finances, kept private.</h2>
-    <p class="section-sub">Pocket Buddy never connects to your bank and has no accounts or servers. Your records live on your device and, if you choose, in your own private iCloud.</p>
-    <ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>No sign-up, no ads, no tracking</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>Optional private iCloud sync between iPhone and iPad</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>Face ID, Touch ID or passcode App Lock</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg><span>Widgets hide amounts when App Lock is on</span></li></ul>
+  <div>
+    <div class="eyebrow reveal">Privacy</div>
+    <h2 class="section-title serif sw">Your finances, kept private.</h2>
+    <p class="section-sub reveal">Pocket Buddy never connects to your bank and has no accounts or servers. Your records live on your device and, if you choose, in your own private iCloud.</p>
+    <ul class="checks reveal"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>No sign-up, no ads, no tracking</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>Optional private iCloud sync between iPhone and iPad</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>Face ID, Touch ID or passcode App Lock</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="7.5 12.5 10.5 15.5 16.5 9"/></svg><span>Widgets hide amounts when App Lock is on</span></li></ul>
   </div>
-  <div class="panel reveal">
-    <h3 style="font-size:22px;margin-bottom:8px">Help and information</h3>
+  <div class="panel reveal right">
+    <h3 style="font-size:24px;margin-bottom:8px">Help and information</h3>
     <p style="color:var(--t-muted)">Read how Pocket Buddy handles your data, find answers to common questions, or contact us directly.</p>
     <div class="info-links">
       <a class="btn btn-ghost" href="https://hexoryxapps.github.io/pocket-buddy/privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Privacy Policy</a>
       <a class="btn btn-ghost" href="https://hexoryxapps.github.io/pocket-buddy/support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> Support</a>
-      <a class="btn btn-ghost" href="mailto:hexoryxapps.support@gmail.com?subject=Pocket%20Buddy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email us</a>
+      <a class="btn btn-ghost" href="mailto:hexoryxapps.support@gmail.com?subject=Pocket%20Buddy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Email us</a>
     </div>
   </div>
 </div></section>
+
+<section class="dark-band"><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">FAQ</div><h2 class="section-title serif sw">Good to know.</h2></div>
+  <div class="faq" data-stagger><details class="reveal"><summary>Does Pocket Buddy connect to my bank?</summary><div class="ans">No. You add your records yourself, so there are no bank logins and nothing leaves your control.</div></details><details class="reveal"><summary>How do I back up my data?</summary><div class="ans">Go to Settings, then Backup. You can also turn on iCloud sync in Settings to keep your iPhone and iPad in step.</div></details><details class="reveal"><summary>How do I delete my data?</summary><div class="ans">Delete records, wallets or your profile in the app, or delete the app. To remove iCloud copies, open iPhone Settings, tap your name, then iCloud, Manage Account Storage, Pocket Buddy.</div></details><details class="reveal"><summary>I forgot my App Lock passcode.</summary><div class="ans">Use the <b>Forgot passcode</b> option on the lock screen.</div></details><details class="reveal"><summary>How are exchange rates updated?</summary><div class="ans">Pocket Buddy can fetch current exchange rates automatically, or you can enter your own rates at any time.</div></details><details class="reveal"><summary>Is Pocket Buddy financial advice?</summary><div class="ans">No. Pocket Buddy is a record-keeping tool to help you see and plan your money. It does not provide financial advice.</div></details></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="center" style="margin-bottom:34px"><div class="eyebrow reveal">Also from Hex Oryx</div></div>
+  <a class="other-app reveal" href="../../apps/wordwick/index.html" style="max-width:720px;margin:0 auto"><img src="../../assets/wordwick/icon.png" alt=""><div><h4>WordWick</h4><p>Grow your vocabulary, one remarkable word at a time.</p></div><span class="go">→</span></a>
+</div></section>
 <footer><div class="wrap">
-  <div>© <span class="yr">2026</span> Hex Oryx. Independent apps for Apple devices.</div>
-  <div class="links">
-    <a href="../../apps/wordwick/index.html">WordWick</a>
-    <a href="../../apps/pocket-buddy/index.html">Pocket Buddy</a>
-    <a href="mailto:hexoryxapps.support@gmail.com">Contact</a>
+  <div class="cols">
+    <div>
+      <a class="brand" href="../../index.html"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgf)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
+      <p style="max-width:300px">An independent studio crafting simple, private apps for iPhone, iPad and Apple Watch.</p>
+    </div>
+    <div><h5>Apps</h5><ul><li><a href="../../apps/wordwick/index.html">WordWick</a></li><li><a href="../../apps/pocket-buddy/index.html">Pocket Buddy</a></li></ul></div>
+    <div><h5>Support</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/support">WordWick support</a></li><li><a href="https://hexoryxapps.github.io/pocket-buddy/support">Pocket Buddy support</a></li><li><a href="mailto:hexoryxapps.support@gmail.com">Email us</a></li></ul></div>
+    <div><h5>Privacy</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/privacy">WordWick privacy</a></li><li><a href="https://hexoryxapps.github.io/pocket-buddy/privacy">Pocket Buddy privacy</a></li></ul></div>
   </div>
+  <div class="bottom"><div>© <span class="yr">2026</span> Hex Oryx. All rights reserved.</div><div>Made with care for Apple devices.</div></div>
 </div></footer>
-<script>
-document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear());
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
+<script src="../../assets/site.js"></script>
 </body>
 </html>

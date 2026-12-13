@@ -39,7 +39,7 @@
       <div class="platforms reveal"><span>iPhone</span><span>iPad</span><span>Apple Watch</span><span>Widgets</span><span>Dark mode</span></div>
       <div class="cta reveal" style="justify-content:flex-start">
         <a class="store-btn " href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>Download on the</small>App Store</span></a>
-        <a class="btn btn-ghost" href="#features">See features</a>
+        <a class="btn btn-ghost" href="#film"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch the film</a>
       </div>
     </div>
     <div class="phone-stack" aria-hidden="true"><div class="phone p1"><img src="../../assets/wordwick/01-word-feed.webp" alt=""></div><div class="phone p2"><img src="../../assets/wordwick/02-word-details.webp" alt=""></div></div>
@@ -47,6 +47,20 @@
 </header>
 
 <section style="padding:0 0 40px"><div class="wrap"><div class="facts reveal"><div><small>Category</small><b>Education</b></div><div><small>Platforms</small><b>iPhone · iPad · Watch</b></div><div><small>Price</small><b>Free</b></div><div><small>Requires</small><b>iOS 18 or later</b></div></div></div></section>
+
+<section id="film" class="film"><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">Watch the film</div><h2 class="section-title serif sw">See WordWick in action.</h2><p class="section-sub reveal">A short tour of what WordWick does, and what makes it different from typical vocabulary apps.</p></div>
+  <div class="film-frame reveal">
+    <video id="wwFilm" playsinline preload="none" poster="../../assets/wordwick/film/poster-16x9.jpg"
+      data-wide="../../assets/wordwick/film/wordwick-film-16x9.mp4" data-wide-poster="../../assets/wordwick/film/poster-16x9.jpg"
+      data-tall="../../assets/wordwick/film/wordwick-film-9x16.mp4" data-tall-poster="../../assets/wordwick/film/poster-9x16.jpg">
+      <source src="../../assets/wordwick/film/wordwick-film-16x9.mp4" type="video/mp4">
+      Your browser does not support HTML video. <a href="../../assets/wordwick/film/wordwick-film-16x9.mp4">Download the WordWick film</a>.
+    </video>
+    <button class="film-play" type="button" aria-label="Play the WordWick film"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><em>Play film <small>1:32</small></em></button>
+  </div>
+</div></section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"WordWick: build a vocabulary that sets you apart","description":"A short tour of WordWick, the English vocabulary app for iPhone, iPad and Apple Watch by Hex Oryx.","thumbnailUrl":"https://hexoryxapps.github.io/assets/wordwick/film/poster-16x9.jpg","contentUrl":"https://hexoryxapps.github.io/assets/wordwick/film/wordwick-film-16x9.mp4","uploadDate":"2026-12-13","duration":"PT1M32S"}</script>
 
 <section id="features"><div class="wrap">
   <div class="center"><div class="eyebrow reveal">Features</div><h2 class="section-title serif sw">Everything you need. Nothing you don’t.</h2><p class="section-sub reveal">Built to make learning new words feel like a small daily pleasure, not homework.</p></div>
@@ -112,5 +126,17 @@
   <div class="bottom"><div>© <span class="yr">2026</span> Hex Oryx. All rights reserved.</div><div>Made with care for Apple devices.</div></div>
 </div></footer>
 <script src="../../assets/site.js"></script>
+<script>
+(function(){var v=document.getElementById('wwFilm');if(!v)return;var f=v.parentNode,b=f.querySelector('.film-play');
+ var tall=window.matchMedia('(max-width:640px) and (orientation:portrait)').matches;
+ if(tall){f.querySelector('.film-play small').textContent='0:59';v.poster=v.dataset.tallPoster;v.querySelector('source').src=v.dataset.tall;f.classList.add('tall');v.load();}
+ b.addEventListener('click',function(){v.play();});
+ v.addEventListener('play',function(){v.controls=true;f.classList.add('playing');});
+ v.addEventListener('pause',function(){if(!v.seeking)f.classList.remove('playing');});
+ v.addEventListener('ended',function(){f.classList.remove('playing');});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(!e[0].isIntersecting&&!v.paused)v.pause();},{threshold:.2}).observe(v);}
+})();
+</script>
+
 </body>
 </html>

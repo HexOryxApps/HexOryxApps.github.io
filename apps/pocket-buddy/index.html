@@ -39,7 +39,7 @@
       <div class="platforms reveal"><span>iPhone</span><span>iPad</span><span>Widgets</span><span>iCloud sync</span><span>Face ID</span></div>
       <div class="cta reveal" style="justify-content:flex-start">
         <span class="btn btn-primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg> Coming soon to the App Store</span>
-        <a class="btn btn-ghost" href="#features">See features</a>
+        <a class="btn btn-ghost" href="#film"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>Watch the film</a>
       </div>
     </div>
     <div class="phone-stack" aria-hidden="true"><div class="phone p1"><img src="../../assets/pocket-buddy/01-dashboard.webp" alt=""></div><div class="phone p2"><img src="../../assets/pocket-buddy/03-wallets.webp" alt=""></div></div>
@@ -47,6 +47,19 @@
 </header>
 
 <section style="padding:0 0 40px"><div class="wrap"><div class="facts reveal"><div><small>Category</small><b>Finance</b></div><div><small>Platforms</small><b>iPhone · iPad</b></div><div><small>Account</small><b>Not needed</b></div><div><small>Availability</small><b>Coming soon</b></div></div></div></section>
+
+<section id="film" class="film"><div class="wrap">
+  <div class="center"><div class="eyebrow reveal">Watch the film</div><h2 class="section-title serif sw">Meet Sam, and see Pocket Buddy in action.</h2><p class="section-sub reveal">A short story about where your money goes, and how Pocket Buddy makes it clear.</p></div>
+  <div class="film-frame reveal">
+    <video id="pbFilm" playsinline preload="none" poster="../../assets/pocket-buddy/film/poster-16x9.jpg?v=4"
+      data-wide="../../assets/pocket-buddy/film/pocket-buddy-film-16x9.mp4" data-wide-poster="../../assets/pocket-buddy/film/poster-16x9.jpg?v=4">
+      <source src="../../assets/pocket-buddy/film/pocket-buddy-film-16x9.mp4" type="video/mp4">
+      Your browser does not support HTML video. <a href="../../assets/pocket-buddy/film/pocket-buddy-film-16x9.mp4">Download the Pocket Buddy film</a>.
+    </video>
+    <button class="film-play" type="button" aria-label="Play the Pocket Buddy film"><span class="fp-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="fp-label">Watch the film <i>1:26</i></span></button>
+  </div>
+</div></section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Pocket Buddy: know where your money goes","description":"A short tour of Pocket Buddy, the money manager for iPhone and iPad by Hex Oryx.","thumbnailUrl":"https://hexoryxapps.github.io/assets/pocket-buddy/film/poster-16x9.jpg?v=4","contentUrl":"https://hexoryxapps.github.io/assets/pocket-buddy/film/pocket-buddy-film-16x9.mp4","uploadDate":"2026-12-13","duration":"PT1M26S"}</script>
 
 <section id="features"><div class="wrap">
   <div class="center"><div class="eyebrow reveal">Features</div><h2 class="section-title serif sw">Everything you need. Nothing you don’t.</h2><p class="section-sub reveal">From a quick coffee to your full net worth, Pocket Buddy keeps every number in its place.</p></div>
@@ -109,5 +122,14 @@
   <div class="bottom"><div>© <span class="yr">2026</span> Hex Oryx. All rights reserved.</div><div>Made with care for Apple devices.</div></div>
 </div></footer>
 <script src="../../assets/site.js?v=20261213b"></script>
+<script>
+(function(){var v=document.getElementById('pbFilm');if(!v)return;var f=v.parentNode,b=f.querySelector('.film-play');
+ b.addEventListener('click',function(){v.play();});
+ v.addEventListener('play',function(){v.controls=true;f.classList.add('playing');});
+ v.addEventListener('pause',function(){if(!v.seeking)f.classList.remove('playing');});
+ v.addEventListener('ended',function(){f.classList.remove('playing');});
+ if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(!e[0].isIntersecting&&!v.paused)v.pause();},{threshold:.2}).observe(v);}
+})();
+</script>
 </body>
 </html>

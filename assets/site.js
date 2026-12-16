@@ -142,7 +142,7 @@
   var root = (function(){ var l = $('link[rel=stylesheet][href$="assets/site.css"]'); return l ? l.getAttribute('href').replace('assets/site.css','') : ''; })();
   function target(href){
     if (/wordwick/.test(href)) return {c:'#2a1d10', f:'#f6efe2', h:'#e8b56a', img:root+'assets/wordwick/icon.png', n:'WordWick'};
-    if (/pocket-buddy/.test(href)) return {c:'#0a1d5c', f:'#eef3ff', h:'#4fe0c4', img:root+'assets/pocket-buddy/icon.png', n:'Pocket Buddy'};
+    if (/coin-nest/.test(href)) return {c:'#0a1d5c', f:'#eef3ff', h:'#4fe0c4', img:root+'assets/coin-nest/icon.png', n:'Coin Nest'};
     return {c:'#06080e', f:'#ffffff', h:'#f5a524', img:null, n:'Hex Oryx'};
   }
   function makeSplash(t){
@@ -173,7 +173,7 @@
     var href = el.getAttribute && el.getAttribute('href') || '';
     var t = target(href);
     var col = getComputedStyle(document.body).getPropertyValue('--t-accent').trim() || '#f5a524';
-    burst(x, y, /wordwick|pocket-buddy/.test(href) ? t.h : col);
+    burst(x, y, /wordwick|coin-nest/.test(href) ? t.h : col);
     if (el.classList.contains('btn')) {
       var rc = el.getBoundingClientRect(), sz = Math.max(rc.width, rc.height)*2.2, rp = document.createElement('span');
       rp.className='ripple'; rp.style.width = rp.style.height = sz+'px';

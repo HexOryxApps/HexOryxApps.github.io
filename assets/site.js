@@ -15,10 +15,10 @@
     else {
       var close = function(){ if(intro){ intro.classList.add('done'); setTimeout(function(){ intro && intro.remove(); intro=null; },800); } };
       intro.addEventListener('click', close);
-      setTimeout(close, 2100);
+      setTimeout(close, 1400);
     }
   }
-  var introDelay = intro ? 1900 : 0;
+  var introDelay = intro ? 1300 : 0;
 
   /* split words for headline animation */
   $$('.sw').forEach(function(el){

@@ -1,4 +1,4 @@
-/* Hex Oryx. Dark studio ground, one typeface (Archivo), one quiet effect: a honeycomb that lights up near the pointer. */
+/* Hex Oryx. Dark studio ground, one typeface (Archivo), a honeycomb that lights up near the pointer. Motion lives at the end of this file, under .fx. */
 @font-face{font-family:"Archivo";src:url("fonts/archivo-latin-var.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{
   --bg:#0b0d13;--panel:#131620;--fg:#f4f1ea;--soft:#b3b4bd;--line:rgba(244,241,234,.14);--key:#f5a524;--onkey:#1b1002;--comb:245,165,36;
@@ -18,6 +18,7 @@ ul,ol{list-style:none;padding:0}
 :focus-visible{outline:3px solid var(--key);outline-offset:4px;border-radius:6px}
 ::selection{background:#f5a524;color:#1b1002}
 .wrap{max-width:1240px;margin:0 auto;padding:0 var(--gut);position:relative}
+#apps{padding-top:clamp(40px,5vw,72px)}
 .skip{position:fixed;left:12px;top:-80px;z-index:60;background:#f5a524;color:#1b1002;padding:12px 18px;border-radius:10px}.skip:focus{top:12px}
 section{padding-top:var(--gap)}
 .lede{color:var(--soft);font-size:clamp(17px,1.4vw,20px);max-width:36em;margin-top:18px}
@@ -49,8 +50,9 @@ section{padding-top:var(--gap)}
 
 /* phones */
 .phone{position:relative;border-radius:15.5%/7.3%;padding:2.1%;background:linear-gradient(145deg,#5d6275,#1b1d26 16%,#0b0c10 50%,#1b1d26 84%,#4a4f61);box-shadow:0 40px 70px -34px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.16)}
-.phone img{width:100%;aspect-ratio:600/1303;object-fit:cover;border-radius:14%/6.5%}
-.phone::after{content:"";position:absolute;left:50%;top:3%;width:29%;aspect-ratio:3.5;transform:translateX(-50%);border-radius:99px;background:#000}
+.screen{display:block;position:relative;overflow:hidden;aspect-ratio:600/1303;border-radius:14%/6.5%;background:#000;transform:translateZ(0)}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone::after{content:"";position:absolute;left:50%;top:3%;width:29%;aspect-ratio:3.5;transform:translateX(-50%);border-radius:99px;background:#000;z-index:9}
 
 /* home hero */
 .hero{padding:0;overflow:clip}
@@ -145,10 +147,6 @@ details[open] summary::after{transform:rotate(45deg)}
 .other{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px 26px;text-decoration:none;transition:border-color .2s;margin-top:28px}
 .other:hover{border-color:var(--key)}.other img{width:68px;height:68px;border-radius:16px}.other h3{font-size:22px}.other p{color:var(--soft)}
 
-/* one gentle entrance, nothing else moves by itself */
-.js .in-up{opacity:0;transform:translateY(14px)}
-.js .in-up.in{opacity:1;transform:none;transition:opacity .6s,transform .7s var(--out)}
-
 @media(max-width:1000px){.can,.four{grid-template-columns:1fr 1fr}.tour{grid-template-columns:1fr 1fr}}
 @media(max-width:800px){
   body{font-size:16.5px}
@@ -174,5 +172,60 @@ details[open] summary::after{transform:rotate(45deg)}
 }
 @media(max-width:380px){.nav .xs{display:none}}
 
+/* ---------- motion: everything here is switched off when reduced motion is on ---------- */
+.w{display:inline-block;overflow:clip;padding:.06em .05em .16em 0;margin:-.06em -.05em -.16em 0;vertical-align:top}
+.w>span{display:inline-block}
+.fx h1 .w>span{animation:rise .95s var(--out) both;animation-delay:calc(var(--i)*70ms + 60ms)}
+@keyframes rise{from{transform:translateY(112%) rotate(4deg)}}
+.fx h2 .w>span{transform:translateY(112%) rotate(3deg);transform-origin:0 100%}
+.fx h2.in .w>span{transform:none;transition:transform .85s var(--out) calc(var(--i)*45ms)}
+.fx .hero :is(.lede,.say,.acts,.crumb,.icon){animation:soft .9s var(--out) .38s both}
+.fx .hero .icon{animation-delay:.05s}.fx .hero .crumb{animation-delay:0s}.fx .hero .acts{animation-delay:.5s}
+@keyframes soft{from{opacity:0;transform:translateY(18px)}}
+
+.fx .in-up{opacity:0;transform:translateY(24px)}
+.fx .in-up.in{opacity:1;transform:none;transition:opacity .7s calc(var(--d,0)*80ms),transform .8s var(--out) calc(var(--d,0)*80ms)}
+.fx .four path,.fx .four circle,.fx .four rect{stroke-dasharray:1;stroke-dashoffset:1}
+.fx .four .in :is(path,circle,rect){stroke-dashoffset:0;transition:stroke-dashoffset 1.2s ease-in-out calc(var(--d,0)*80ms + .2s)}
+.fx .levels li{opacity:0;transform:translateY(calc(18px + var(--i)*7px))}
+.fx .levels.in li{opacity:1;transform:none;transition:opacity .6s calc(var(--i)*70ms),transform .8s var(--out) calc(var(--i)*70ms)}
+.fx .prose .lit{opacity:.3;transition:opacity .4s}.fx .prose .lit.on{opacity:1}
+
+/* phones: arrive once, lean towards the pointer, drift at two depths */
+.fx .pair figure{animation:arrive 1.25s var(--out) .18s both}.fx .pair figure:last-child{animation-delay:.32s}
+@keyframes arrive{from{opacity:0;transform:translateY(90px) rotate(5deg)}}
+.fx .pair figure,.fx .shots .phone{translate:0 calc(var(--y,0)*1px)}
+.fx :is(.pair,.shots) .phone{transform:perspective(900px) rotateY(calc(var(--mx,0)*7deg)) rotateX(calc(var(--my,0)*-5deg)) translate(calc(var(--mx,0)*var(--z,6)*1px),calc(var(--my,0)*var(--z,6)*1px))}
+.pair figure:last-child .phone,.shots .phone:last-child{--z:13}
+/* screens move the way an iPhone moves between views */
+.screen img{transition:transform .75s cubic-bezier(.32,.72,0,1),filter .75s}
+.screen img.next{transform:translateX(101%)}.screen img.past{transform:translateX(-28%);filter:brightness(.72)}
+
+/* panels settle into place as they arrive */
+.fx .product{transform:scale(calc(.93 + var(--e,1)*.07));transform-origin:50% 0}
+.fx .film-frame{transform:scale(calc(.9 + var(--e,1)*.1));transform-origin:50% 0}
+.fx .film-frame.playing{transform:none}
+.fx :is(.btn,.store){transition:background-color .2s,border-color .2s,color .2s,translate .35s var(--out)}
+.fx .other img{transition:transform .5s var(--out)}.fx .other:hover img{transform:scale(1.07) rotate(-3deg)}
+.brand svg{transition:transform .6s var(--out)}.fx .brand:hover svg{transform:rotate(60deg)}
+.fx details[open] .ans{animation:soft .45s var(--out)}
+.fx .giant{clip-path:inset(0 0 calc((1 - var(--e,1))*100%) 0);transform:translateY(calc((1 - var(--e,1))*34%))}
+
+/* app tour: one phone stays beside the words and changes screen with them */
+@media(min-width:801px){
+  .tourx.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px)}
+  .tourx.on .tour{display:block;margin:0}
+  .tourx.on .tour li{min-height:64vh;display:flex;flex-direction:column;justify-content:center;opacity:.32;transition:opacity .5s}
+  .tourx.on .tour li.now{opacity:1}
+  .tourx.on .tour li .phone{display:none}
+  .tourx.on .tour h3{font-size:clamp(28px,3vw,42px);margin:0 0 12px}.tourx.on .tour p{font-size:clamp(17px,1.35vw,19px);max-width:27em}
+  .stick{position:sticky;top:calc(50vh + 34px - min(39vh,330px));height:min(78vh,660px);display:grid;place-items:center}
+  .stick .phone{height:100%;aspect-ratio:600/1290;padding:7px}.stick .screen{height:100%;aspect-ratio:auto}
+}
+@media(max-width:800px){.stick{display:none}}
+
+/* between pages: a cross-fade, with the app icon travelling to its new place */
 @view-transition{navigation:auto}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}.js .in-up{opacity:1;transform:none}*,*::before,*::after{transition:none!important}}
+.ww .id img,.p-ww .app .icon{view-transition-name:ww-icon}.cn .id img,.p-cn .app .icon{view-transition-name:cn-icon}
+::view-transition-group(*){animation-duration:.45s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*,*::before,*::after{transition:none!important}}

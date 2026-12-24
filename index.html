@@ -16,6 +16,7 @@
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("fx")</script>
 <link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/main.css?v=20261224d">
+<link rel="stylesheet" href="assets/shelf.css?v=20261224e">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,15 +31,14 @@
 </div></nav>
 <main id="main">
 
-<section class="hero comb"><div class="wrap">
-  <div><h1><span class="w"><span style="--i:0">Thoughtful</span></span> <span class="w"><span style="--i:1">apps,</span></span> <span class="w"><span style="--i:2">crafted</span></span> <span class="w"><span style="--i:3">for</span></span> <span class="w"><span style="--i:4">everyday</span></span> <span class="w"><span style="--i:5">life.</span></span></h1>
-    <p class="lede">Hex Oryx is an independent studio. We make WordWick for building your vocabulary and Coin Nest for managing your money.</p>
+<section class="hero home comb"><div class="wrap">
+  <div><h1><span class="w"><span style="--i:0">Thoughtful</span></span> <span class="w"><span style="--i:1">apps,</span></span> <span class="w"><span style="--i:2">crafted</span></span> <span class="w"><span style="--i:3">for</span></span> <span class="w"><span style="--i:4">everyday</span></span> <span class="w"><span style="--i:5">life.</span></span></h1></div>
+  <div><p class="lede">Hex Oryx is an independent studio. We make WordWick for building your vocabulary and Coin Nest for managing your money.</p>
     <div class="acts"><a class="btn full" href="#apps">See our apps</a><a class="store" aria-label="Download WordWick on the App Store" href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>WordWick on the</small>App Store</span></a></div></div>
-  <div class="pair">
-    <figure><div class="phone" data-more="assets/wordwick/02-word-details.webp assets/wordwick/04-quiz-question.webp"><span class="screen"><img src="assets/wordwick/01-word-feed.webp" width="600" height="1303" alt="WordWick showing the word Neutralize and its meaning"></span></div><figcaption><img src="assets/wordwick/icon.png" width="256" height="256" alt=""><a href="apps/wordwick/index.html">WordWick</a></figcaption></figure>
-    <figure><div class="phone" data-more="assets/coin-nest/app-wallets.webp assets/coin-nest/app-budgets.webp"><span class="screen"><img src="assets/coin-nest/app-dashboard.webp" width="600" height="1303" alt="Coin Nest dashboard with net worth and balance"></span></div><figcaption><img src="assets/coin-nest/icon.png" width="256" height="256" alt=""><a href="apps/coin-nest/index.html">Coin Nest</a></figcaption></figure>
-  </div>
-</div></section>
+</div>
+<div class="boxes" id="boxes" role="group" aria-label="A shelf of screens from our apps"></div>
+<noscript><style>.boxes{display:none}.home .wrap{padding-bottom:48px}</style></noscript>
+</section>
 
 <section id="apps" aria-label="Our apps"><div class="wrap">
   <article class="product ww comb">
@@ -127,5 +127,6 @@
   <p class="fine">© <span class="yr">2026</span> Hex Oryx. All rights reserved.</p>
 </footer>
 <script src="assets/app.js?v=20261224d" onerror="document.documentElement.classList.remove('fx')"></script>
+<script src="assets/shelf.js?v=20261224e" onerror="document.getElementById('boxes').remove()"></script>
 </body>
 </html>

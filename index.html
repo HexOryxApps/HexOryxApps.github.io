@@ -9,175 +9,127 @@
 <meta property="og:title" content="Hex Oryx · Thoughtful apps for iPhone, iPad and Apple Watch">
 <meta property="og:description" content="Hex Oryx is an independent studio crafting simple, private apps for iPhone, iPad and Apple Watch. Meet WordWick and Coin Nest.">
 <meta property="og:url" content="https://hexoryxapps.github.io/">
-<meta name="theme-color" content="#06080e">
+<meta property="og:image" content="https://hexoryxapps.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#9fb4c3">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23g)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
-<script>(function(d){d.classList.add("js");try{var s=JSON.parse(sessionStorage.getItem("hxo-splash")||"null");if(s&&Date.now()-s.t<4000){d.classList.add("arrive");d.style.setProperty("--arrive",s.c)}}catch(e){}})(document.documentElement)</script>
-<link rel="stylesheet" href="assets/site.css?v=20261216">
-<link rel="stylesheet" href="assets/premium.css?v=20261217c">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="assets/fonts/archivo-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/main.css?v=20261224b">
 </head>
 <body class="home">
-<div class="progress" aria-hidden="true"></div>
-<div class="cursor-glow" aria-hidden="true"></div>
-<div class="intro" aria-hidden="true"><div class="mark">
-  <svg viewBox="0 0 32 32"><defs><linearGradient id="ilg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path class="hex" d="M16 2l12.12 7v14L16 30 3.88 23V9z"/><path class="h" d="M11 10.5v11M21 10.5v11M11 16h10"/></svg>
-  <div class="word"><span style="animation-delay:0.50s">H</span><span style="animation-delay:0.56s">E</span><span style="animation-delay:0.62s">X</span>&nbsp;<span style="animation-delay:0.75s"><b>O</b></span><span style="animation-delay:0.81s"><b>R</b></span><span style="animation-delay:0.87s"><b>Y</b></span><span style="animation-delay:0.93s"><b>X</b></span></div>
-</div></div>
-<nav class="nav"><div class="wrap">
-  <a class="brand" href="index.html" aria-label="Hex Oryx home"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgn)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="scene" data-base="" aria-hidden="true"></canvas>
+<nav class="nav t-day" aria-label="Main"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Hex Oryx home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgn)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex Oryx</span></a>
   <ul>
-    <li><a href="index.html#apps">Apps</a></li>
-    <li class="hide-sm"><a href="index.html#about">About</a></li>
-    <li class="hide-sm"><a href="index.html#faq">FAQ</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="index.html#apps"><span>Apps</span></a></li>
+    <li><a href="index.html#about"><span>About</span></a></li>
+    <li class="xs"><a href="index.html#faq"><span>FAQ</span></a></li>
+    <li><a href="index.html#contact"><span>Contact</span></a></li>
   </ul>
 </div></nav>
+<main id="main">
 
-<header class="hero">
-  <div class="hexgrid" aria-hidden="true"></div>
-  <div class="glow a"></div><div class="glow b"></div>
-  <div class="wrap">
-    <a class="pill reveal" href="#apps" style="text-decoration:none"><i></i>WordWick is on the App Store, Coin Nest is coming soon <b style="color:var(--accent);margin-left:4px">See our apps →</b></a>
-    <h1 class="headline sw">Thoughtful apps, crafted for <em>everyday life.</em></h1>
-    <p class="lead reveal">An independent studio building simple, beautiful and private apps for iPhone, iPad and Apple Watch. No accounts, no ads, no tracking.</p>
-    <div class="cta reveal">
-      <a class="btn btn-primary" href="#apps">Explore our apps <span>→</span></a>
-      <a class="store-btn " aria-label="Download WordWick on the App Store" href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>WordWick on the</small>App Store</span></a>
-      <span class="badge"><i></i>Coming soon to the App Store</span>
-    </div>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <div class="dev d1"><img src="assets/wordwick/01-word-feed.webp" alt=""></div>
-    <div class="dev d2"><img src="assets/coin-nest/app-dashboard.webp" alt=""></div>
-    <div class="dev d3"><img src="assets/wordwick/05-streak.webp" alt=""></div>
-  </div>
-</header>
-
-<div class="marquee" aria-hidden="true"><div class="track"><span>Private by design</span><span>No ads</span><span>No tracking</span><span>No accounts needed</span><span>Made for iPhone</span><span>iPad</span><span>Apple Watch</span><span>Home Screen widgets</span><span>Dark mode</span><span>Crafted with care</span><span>Private by design</span><span>No ads</span><span>No tracking</span><span>No accounts needed</span><span>Made for iPhone</span><span>iPad</span><span>Apple Watch</span><span>Home Screen widgets</span><span>Dark mode</span><span>Crafted with care</span></div></div>
-
-<section id="apps"><div class="wrap">
-  <div class="center">
-    <div class="eyebrow reveal">Our apps</div>
-    <h2 class="section-title sw">Made to do one thing <em>brilliantly.</em></h2>
-    <p class="section-sub reveal">Every Hex Oryx app is designed to feel at home on Apple devices, and to keep your data where it belongs: with you.</p>
-  </div>
-  <div class="apps" data-stagger>
-    <a class="app-card ww tilt reveal" href="apps/wordwick/index.html">
-      <div class="shine"></div>
-      <div class="top">
-        <span class="badge live"><i></i>Now available</span>
-        <div class="row"><img class="icon" src="assets/wordwick/icon.png" alt="WordWick app icon"><div><h3>WordWick</h3><div class="tag">Education · iPhone, iPad, Apple Watch</div></div></div>
-        <p>Grow your vocabulary, one remarkable word at a time. Over 10,000 words with meanings, examples, origins, quizzes, streaks and widgets.</p>
-        <span class="more">Discover WordWick <span>→</span></span>
-      </div>
-      <div class="shots"><img src="assets/wordwick/01-word-feed.webp" alt="" loading="lazy"><img src="assets/wordwick/02-word-details.webp" alt="" loading="lazy"></div>
-    </a>
-    <a class="app-card pb tilt reveal" href="apps/coin-nest/index.html">
-      <div class="shine"></div>
-      <div class="top">
-        <span class="badge"><i></i>Coming soon</span>
-        <div class="row"><img class="icon" src="assets/coin-nest/icon.png" alt="Coin Nest app icon"><div><h3>Coin Nest</h3><div class="tag">Finance · iPhone and iPad</div></div></div>
-        <p>Your pocket money manager. Wallets, budgets, savings goals, gold and silver, receipts and insights, private by design.</p>
-        <span class="more">Discover Coin Nest <span>→</span></span>
-      </div>
-      <div class="shots"><img src="assets/coin-nest/app-dashboard.webp" alt="" loading="lazy"><img src="assets/coin-nest/app-wallets.webp" alt="" loading="lazy"></div>
-    </a>
-  </div>
+<section class="hero t-day" data-tone="day" data-scene="hero"><div class="wrap">
+  <h1 aria-label="Thoughtful apps, crafted for everyday life."><span class="l" style="--i:0" aria-hidden="true"><span>Thoughtful</span></span><span class="l" style="--i:1" aria-hidden="true"><span>apps, crafted for</span></span><span class="l" style="--i:2" aria-hidden="true"><span>everyday life.</span></span></h1>
+  <p>An independent studio building simple, beautiful and private apps for iPhone, iPad and Apple Watch.</p>
+  <div class="acts"><a class="btn full" href="#apps">See our apps</a><a class="store" aria-label="Download WordWick on the App Store" href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>WordWick on the</small>App Store</span></a></div>
 </div></section>
 
-<section class="story" style="padding:0" aria-label="App highlights">
-  <div class="pin"><div class="wrap">
-    <div><div class="steps"><div class="step" data-bg="#1c130a" data-fg="#fbf3e4" data-ring="rgba(232,181,106,.5)"><div class="app-chip"><img src="assets/wordwick/icon.png" alt="">WordWick</div><h3>A remarkable word, every time you open it.</h3><p>WordWick serves a steady stream of uncommon, useful words, picked for your level and the topics you love.</p><img class="step-img" src="assets/wordwick/01-word-feed.webp" alt="WordWick word feed" loading="lazy"></div><div class="step" data-bg="#1c130a" data-fg="#fbf3e4" data-ring="rgba(232,181,106,.5)"><div class="app-chip"><img src="assets/wordwick/icon.png" alt="">WordWick</div><h3>Meaning, examples and the story behind it.</h3><p>Every word comes with a clear definition, a real example, synonyms, pronunciation and where it came from.</p><img class="step-img" src="assets/wordwick/02-word-details.webp" alt="WordWick word details" loading="lazy"></div><div class="step" data-bg="#061232" data-fg="#eef3ff" data-ring="rgba(79,224,196,.45)"><div class="app-chip"><img src="assets/coin-nest/icon.png" alt="">Coin Nest</div><h3>All your money, at a glance.</h3><p>Coin Nest brings wallets, cards, cash, loans, gold and silver together into one clear picture of your net worth.</p><img class="step-img" src="assets/coin-nest/app-dashboard.webp" alt="Coin Nest dashboard" loading="lazy"></div><div class="step" data-bg="#061232" data-fg="#eef3ff" data-ring="rgba(79,224,196,.45)"><div class="app-chip"><img src="assets/coin-nest/icon.png" alt="">Coin Nest</div><h3>Budgets and goals that keep you on track.</h3><p>Plan for a week, a month, a trip or an event, and watch your savings goals grow month by month.</p><img class="step-img" src="assets/coin-nest/app-budgets.webp" alt="Coin Nest budgets" loading="lazy"></div></div><div class="dots" aria-hidden="true"></div></div>
-    <div class="device-col"><div class="device"><div class="ring"></div><div class="screen"><img src="assets/wordwick/01-word-feed.webp" alt="WordWick word feed" loading="lazy"><img src="assets/wordwick/02-word-details.webp" alt="WordWick word details" loading="lazy"><img src="assets/coin-nest/app-dashboard.webp" alt="Coin Nest dashboard" loading="lazy"><img src="assets/coin-nest/app-budgets.webp" alt="Coin Nest budgets" loading="lazy"></div></div></div>
-  </div></div>
+<section class="stretch t-dune" style="--n:1.7" data-tone="dune" data-scene="oryx" id="about"><div class="pin name veil"><div class="wrap"><div class="col">
+  <h2>Built like a hexagon. Hardy like an oryx.</h2>
+  <p>The hexagon is nature’s strongest and most efficient shape. The oryx is the graceful desert antelope that thrives where others struggle.</p>
+  <p>Solid structure and quiet resilience are what we aim for in every app we make.</p>
+</div></div></div></section>
+
+<section class="stretch t-ww" data-tone="ww" data-scene="ww1 ww2 ww4" style="--n:3" aria-label="WordWick" id="apps">
+  <div class="pin veil"><div class="wrap"><div class="col">
+      <div class="id"><img src="assets/wordwick/icon.png" width="256" height="256" alt=""><div><h2 style="font-size:inherit;font-weight:inherit"><b>WordWick</b></h2><span class="state">On the App Store</span></div></div>
+      <div class="steps">
+        <div class="step on"><h3>A remarkable word, every time you open it.</h3><p>A steady stream of uncommon, useful words, picked for your level and the topics you love.</p><img class="shot" src="assets/wordwick/01-word-feed.webp" width="600" height="1303" alt="" loading="lazy"></div>
+        <div class="step"><h3>Meaning, examples and the story behind it.</h3><p>Every word comes with a clear definition, a real example, synonyms, pronunciation and where it came from.</p><img class="shot" src="assets/wordwick/02-word-details.webp" width="600" height="1303" alt="" loading="lazy"></div>
+        <div class="step"><h3>Quick quizzes that make words stick.</h3><p>Short practice sessions turn new words into words you actually use.</p><img class="shot" src="assets/wordwick/04-quiz-question.webp" width="600" height="1303" alt="" loading="lazy"></div>
+      </div>
+      <div class="ticks" aria-hidden="true"></div>
+      <div class="acts"><a class="store" aria-label="Download WordWick on the App Store" href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>Download on the</small>App Store</span></a><a class="btn" href="apps/wordwick/index.html">Discover WordWick</a></div>
+  </div></div></div>
 </section>
 
-<section><div class="wrap">
-  <div class="center">
-    <div class="eyebrow reveal">By the numbers</div>
-    <h2 class="section-title sw">Small studio. <em>Serious craft.</em></h2>
-  </div>
-  <div class="stats" data-stagger>
-    <div class="stat reveal"><b data-count="2">2</b><span>Apps launching</span></div>
-    <div class="stat reveal"><b data-count="10000" data-suffix="+">10,000+</b><span>Words to discover in WordWick</span></div>
-    <div class="stat reveal"><b data-count="3">3</b><span>Apple platforms</span></div>
-    <div class="stat reveal"><b data-count="0">0</b><span>Ads, trackers or sign-ups</span></div>
+<section class="stretch t-cn" data-tone="cn" data-scene="cn1 cn2 cn3" style="--n:3" aria-label="Coin Nest" id="coin-nest">
+  <div class="pin veil"><div class="wrap"><div class="col">
+      <div class="id"><img src="assets/coin-nest/icon.png" width="256" height="256" alt=""><div><h2 style="font-size:inherit;font-weight:inherit"><b>Coin Nest</b></h2><span class="state">Coming soon to the App Store</span></div></div>
+      <div class="steps">
+        <div class="step on"><h3>All your money, at a glance.</h3><p>Wallets, cards, cash, loans, gold and silver come together in one clear picture of your net worth.</p><img class="shot" src="assets/coin-nest/app-dashboard.webp" width="600" height="1303" alt="" loading="lazy"></div>
+        <div class="step"><h3>Every wallet in one place.</h3><p>Bank accounts, cards, cash, loans and investments, in up to three currencies.</p><img class="shot" src="assets/coin-nest/app-wallets.webp" width="600" height="1303" alt="" loading="lazy"></div>
+        <div class="step"><h3>Budgets that keep you on track.</h3><p>Plan for a week, a month, a trip or an event, and watch your savings goals grow.</p><img class="shot" src="assets/coin-nest/app-budgets.webp" width="600" height="1303" alt="" loading="lazy"></div>
+      </div>
+      <div class="ticks" aria-hidden="true"></div>
+      <div class="acts"><a class="btn" href="apps/coin-nest/index.html">Discover Coin Nest</a></div>
+  </div></div></div>
+</section>
+
+<section class="solid" data-tone="page"><div class="wrap">
+  <h2 class="head rise">What every Hex Oryx app promises</h2>
+  <ul class="vows">
+    <li><strong>Private by design</strong><p>Your data stays on your device, or in your own private iCloud. We never see it.</p></li>
+    <li><strong>No ads, no tracking</strong><p>No advertising, no third-party analytics and no selling of data. Ever.</p></li>
+    <li><strong>No accounts</strong><p>Open the app and start. No sign-up forms, no passwords to remember.</p></li>
+    <li><strong>Simple and focused</strong><p>Clean interfaces that respect your time and get out of your way.</p></li>
+    <li><strong>Made for Apple</strong><p>Native apps with widgets, Face ID, dark mode, adjustable text sizes and Apple Watch, where it makes sense.</p></li>
+  </ul>
+</div></section>
+
+<section class="solid"><div class="wrap">
+  <h2 class="head rise">From idea to your Home Screen</h2>
+  <p class="sub">Hex Oryx is a small, independent studio. Each app starts with a real everyday problem, then is designed, built and polished until it feels effortless to use.</p>
+  <div class="build"><div><div class="hexa" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><polygon class="ghost" points="100.00,12.00 176.21,56.00 176.21,144.00 100.00,188.00 23.79,144.00 23.79,56.00"/><polygon class="fill" points="100.00,12.00 176.21,56.00 176.21,144.00 100.00,188.00 23.79,144.00 23.79,56.00"/><path class="aitch" stroke-width="16" d="M69 66v68M131 66v68M69 100h62"/><path class="edge" pathLength="1" d="M100.00 12.00L176.21 56.00"/><path class="edge" pathLength="1" d="M176.21 56.00L176.21 144.00"/><path class="edge" pathLength="1" d="M176.21 144.00L100.00 188.00"/><path class="edge" pathLength="1" d="M100.00 188.00L23.79 144.00"/><path class="edge" pathLength="1" d="M23.79 144.00L23.79 56.00"/><path class="edge" pathLength="1" d="M23.79 56.00L100.00 12.00"/></svg></div></div>
+    <ol>
+      <li><h3>Spot a real problem</h3><p>Every app starts with an everyday frustration worth fixing.</p></li>
+      <li><h3>Design it simply</h3><p>Sketch, simplify and remove until only what matters is left.</p></li>
+      <li><h3>Build it natively</h3><p>Made with Apple’s own tools, so it feels at home on your device.</p></li>
+      <li><h3>Test and polish</h3><p>Real use, real feedback, and many small details refined.</p></li>
+      <li><h3>Launch and listen</h3><p>Your feedback shapes every update that follows.</p></li>
+    </ol></div>
+</div></section>
+
+<section class="solid"><div class="wrap">
+  <h2 class="head rise">One app at a time</h2>
+  <ul class="shelf">
+    <li><a href="apps/wordwick/index.html"><img src="assets/wordwick/icon.png" width="256" height="256" alt="" loading="lazy"><h3>WordWick</h3><p>Vocabulary for iPhone, iPad and Apple Watch.</p><span class="state">Available now</span></a></li>
+    <li><a href="apps/coin-nest/index.html"><img src="assets/coin-nest/icon.png" width="256" height="256" alt="" loading="lazy"><h3>Coin Nest</h3><p>Money manager for iPhone and iPad.</p><span class="state">Coming soon</span></a></li>
+    <li><div class="row"><span class="blank" aria-hidden="true"><svg viewBox="0 0 100 100"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="11 8"/></svg></span><h3>More apps</h3><p>New ideas are being built right now.</p><span class="state">In the workshop</span></div></li>
+  </ul>
+</div></section>
+
+<section class="solid" id="faq"><div class="wrap asks">
+  <h2 class="head">Questions, answered</h2>
+  <div>
+      <details><summary>Do I need to create an account?</summary><div class="ans">No. None of our apps ask you to sign up or log in. Just open the app and start.</div></details>
+      <details><summary>Do your apps collect my data?</summary><div class="ans">No. We do not collect, store or sell your personal data. WordWick keeps everything on your device. Coin Nest keeps your records on your device and, only if you turn it on, in your own private iCloud account, which we cannot access.</div></details>
+      <details><summary>Are there ads or in-app tracking?</summary><div class="ans">No ads, no third-party analytics and no tracking of any kind.</div></details>
+      <details><summary>Which devices are supported?</summary><div class="ans">WordWick runs on iPhone, iPad and Apple Watch, with Home Screen and Lock Screen widgets. Coin Nest runs on iPhone and iPad, with widgets and optional iCloud sync between them.</div></details>
+      <details><summary>Where can I download your apps?</summary><div class="ans">WordWick runs on iPhone, iPad and Apple Watch: <a href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener">get WordWick here</a>. Coin Nest, for iPhone and iPad, is coming soon.</div></details>
+      <details><summary>How do I get help or share feedback?</summary><div class="ans">Email us at <a href="mailto:hexoryxapps.support@gmail.com">hexoryxapps.support@gmail.com</a>. We read every message and usually reply within two working days.</div></details>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="center">
-    <div class="eyebrow reveal">Our principles</div>
-    <h2 class="section-title sw">What every Hex Oryx app <em>promises.</em></h2>
-  </div>
-  <div class="values" data-stagger>
-    <div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Private by design</h4><p>Your data stays on your device, or in your own private iCloud. We never see it.</p></div><div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg></div><h4>No ads, no tracking</h4><p>No advertising, no third-party analytics and no selling of data. Ever.</p></div><div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><line x1="3" y1="3" x2="21" y2="21"/></svg></div><h4>No accounts</h4><p>Open the app and start. No sign-up forms, no passwords to remember.</p></div><div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg></div><h4>Simple and focused</h4><p>Clean interfaces that respect your time and get out of your way.</p></div><div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h4>Made for Apple</h4><p>Native apps with widgets, Face ID, dark mode and Apple Watch, where it makes sense.</p></div><div class="value reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div><h4>Crafted with care</h4><p>Thoughtful details, adjustable text sizes and themes that feel just right.</p></div>
-  </div>
+<section class="last t-night" data-tone="night" data-scene="mark" id="contact"><div class="wrap">
+  <h2>Questions, ideas or feedback?</h2>
+  <p>We read every message and usually reply within two working days.</p>
+  <div class="acts"><a class="btn" href="mailto:hexoryxapps.support@gmail.com">hexoryxapps.support@gmail.com</a></div>
 </div></section>
-
-<section id="about"><div class="wrap">
-  <div class="about-grid">
-    <div>
-      <div class="eyebrow reveal">About Hex Oryx</div>
-      <h2 class="section-title sw">An independent studio with a <em>builder’s mindset.</em></h2>
-      <p class="reveal">Hex Oryx is a small, independent app studio. Each app starts with a real everyday problem, then is designed, built and polished with care until it feels effortless to use.</p>
-      <p class="reveal">The name brings together two ideas. The <strong>hexagon</strong> is nature’s strongest and most efficient shape. The <strong>oryx</strong> is the graceful desert antelope that thrives where others struggle. Solid structure and quiet resilience are what we aim for in every app we make.</p>
-      <p class="reveal">No accounts to create, no ads to sit through, no data to hand over. Just well-made apps that do what they promise.</p>
-    </div>
-    <div class="big-mark reveal zoom" aria-hidden="true">
-      <div class="orbit"><i></i></div><div class="orbit o2"><i></i></div>
-      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgb)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg>
-    </div>
-  </div>
-  <div style="margin-top:100px" class="center">
-    <div class="eyebrow reveal">How we build</div>
-    <h3 class="section-title sw" style="font-size:clamp(28px,3.6vw,42px)">From idea to your <em>Home Screen.</em></h3>
-  </div>
-  <div class="timeline"><div class="fill"></div>
-    <div class="tl reveal"><div class="n">1</div><div><h4>Spot a real problem</h4><p>Every app starts with an everyday frustration worth fixing.</p></div></div><div class="tl reveal"><div class="n">2</div><div><h4>Design it simply</h4><p>Sketch, simplify and remove until only what matters is left.</p></div></div><div class="tl reveal"><div class="n">3</div><div><h4>Build it natively</h4><p>Made with Apple’s own tools, so it feels at home on your device.</p></div></div><div class="tl reveal"><div class="n">4</div><div><h4>Test and polish</h4><p>Real use, real feedback, and many small details refined.</p></div></div><div class="tl reveal"><div class="n">5</div><div><h4>Launch and listen</h4><p>Your feedback shapes every update that follows.</p></div></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="center">
-    <div class="eyebrow reveal">What’s next</div>
-    <h2 class="section-title sw">The road <em>ahead.</em></h2>
-    <p class="section-sub reveal">We launch one app at a time, and give each one the attention it deserves. WordWick is out now and Coin Nest is coming soon, with more on the way.</p>
-  </div>
-  <div class="roadmap" data-stagger>
-    <div class="rm reveal"><div class="st" style="color:#3ddc84"><i></i>Available now</div><div class="hd"><img src="assets/wordwick/icon.png" alt=""><h4>WordWick</h4></div><p>Vocabulary for iPhone, iPad and Apple Watch. Out now on the App Store.</p><div class="bar"><i style="--w:1"></i></div><div style="margin-top:18px"><a class="store-btn sm" href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>Download on the</small>App Store</span></a></div></div>
-    <div class="rm reveal"><div class="st"><i></i>Coming soon</div><div class="hd"><img src="assets/coin-nest/icon.png" alt=""><h4>Coin Nest</h4></div><p>Money manager for iPhone and iPad. Coming soon to the App Store.</p><div class="bar"><i style="--w:1"></i></div><div style="margin-top:18px"><span class="badge"><i></i>Coming soon to the App Store</span></div></div>
-    <div class="rm dash reveal"><div class="st" style="color:var(--muted)"><i></i>In the workshop</div><div class="hd"><div style="width:48px;height:48px;border-radius:12px;border:1px dashed var(--line);display:grid;place-items:center;font-size:22px;color:var(--muted)">+</div><h4>More apps</h4></div><p>New ideas are being built right now. Check back soon to see what’s next.</p><div class="bar"><i style="--w:.25"></i></div></div>
-  </div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-  <div class="center">
-    <div class="eyebrow reveal">FAQ</div>
-    <h2 class="section-title sw">Questions, <em>answered.</em></h2>
-  </div>
-  <div class="faq" data-stagger><details class="reveal"><summary>Do I need to create an account?</summary><div class="ans">No. None of our apps ask you to sign up or log in. Just open the app and start.</div></details><details class="reveal"><summary>Do your apps collect my data?</summary><div class="ans">No. We do not collect, store or sell your personal data. WordWick keeps everything on your device. Coin Nest keeps your records on your device and, only if you turn it on, in your own private iCloud account, which we cannot access.</div></details><details class="reveal"><summary>Are there ads or in-app tracking?</summary><div class="ans">No ads, no third-party analytics and no tracking of any kind.</div></details><details class="reveal"><summary>Which devices are supported?</summary><div class="ans">WordWick runs on iPhone, iPad and Apple Watch, with Home Screen and Lock Screen widgets. Coin Nest runs on iPhone and iPad, with widgets and optional iCloud sync between them.</div></details><details class="reveal"><summary>Where can I download your apps?</summary><div class="ans">WordWick runs on iPhone, iPad and Apple Watch: <a href="https://apps.apple.com/app/id6840568705" target="_blank" rel="noopener" style="color:var(--accent)">get WordWick here</a>. Coin Nest, for iPhone and iPad, is coming soon.</div></details><details class="reveal"><summary>How do I get help or share feedback?</summary><div class="ans">Email us at <a href="mailto:hexoryxapps.support@gmail.com" style="color:var(--accent)">hexoryxapps.support@gmail.com</a>. We read every message and usually reply within two working days.</div></details></div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <div class="contact-box reveal zoom">
-    <h2 class="section-title sw">Questions, ideas or <em>feedback?</em></h2>
-    <p>We read every message and usually reply within two working days.</p>
-    <a class="btn btn-primary" href="mailto:hexoryxapps.support@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> hexoryxapps.support@gmail.com</a>
-  </div>
-</div></section>
-<footer><div class="wrap">
+</main>
+<footer data-tone="night" data-scene="rest"><div class="wrap">
   <div class="cols">
-    <div>
-      <a class="brand" href="index.html"><svg class="" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgf)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex <b>Oryx</b></span></a>
-      <p style="max-width:300px">An independent studio crafting simple, private apps for iPhone, iPad and Apple Watch.</p>
-    </div>
-    <div><h5>Apps</h5><ul><li><a href="apps/wordwick/index.html">WordWick</a></li><li><a href="apps/coin-nest/index.html">Coin Nest</a></li></ul></div>
-    <div><h5>Support</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/support">WordWick support</a></li><li><a href="https://hexoryxapps.github.io/coin-nest/support">Coin Nest support</a></li><li><a href="mailto:hexoryxapps.support@gmail.com">Email us</a></li></ul></div>
-    <div><h5>Privacy</h5><ul><li><a href="https://hexoryxapps.github.io/wordwick/privacy">WordWick privacy</a></li><li><a href="https://hexoryxapps.github.io/coin-nest/privacy">Coin Nest privacy</a></li></ul></div>
+    <div><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset=".5" stop-color="#f5a524"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><path d="M16 2l12.12 7v14L16 30 3.88 23V9z" fill="url(#lgf)"/><path d="M11 10.5v11M21 10.5v11M11 16h10" stroke="#1a0f00" stroke-width="2.6" stroke-linecap="round"/></svg><span>Hex Oryx</span></a><p style="max-width:20em;margin-top:10px">An independent studio crafting simple, private apps for iPhone, iPad and Apple Watch.</p></div>
+    <div><h2>Apps</h2><ul><li><a href="apps/wordwick/index.html">WordWick</a></li><li><a href="apps/coin-nest/index.html">Coin Nest</a></li></ul></div>
+    <div><h2>Support</h2><ul><li><a href="https://hexoryxapps.github.io/wordwick/support">WordWick support</a></li><li><a href="https://hexoryxapps.github.io/coin-nest/support">Coin Nest support</a></li><li><a href="mailto:hexoryxapps.support@gmail.com">Email us</a></li></ul></div>
+    <div><h2>Privacy</h2><ul><li><a href="https://hexoryxapps.github.io/wordwick/privacy">WordWick privacy</a></li><li><a href="https://hexoryxapps.github.io/coin-nest/privacy">Coin Nest privacy</a></li></ul></div>
   </div>
-  <div class="bottom"><div>© <span class="yr">2026</span> Hex Oryx. All rights reserved.</div><div>Made with care for Apple devices.</div></div>
+  <p class="end">© <span class="yr">2026</span> Hex Oryx. All rights reserved.</p>
 </div></footer>
-<script src="assets/site.js?v=20261217a"></script>
-<script src="assets/premium.js?v=20261217a"></script>
+<script src="assets/scene.js?v=20261224b"></script>
+<script src="assets/app.js?v=20261224b"></script>
 </body>
 </html>

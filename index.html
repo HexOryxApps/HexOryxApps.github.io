@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23ffd27a'/><stop offset='.5' stop-color='%23f5a524'/><stop offset='1' stop-color='%23ff6b3d'/></linearGradient></defs><path d='M16 2l12.12 7v14L16 30 3.88 23V9z' fill='url(%23g)'/><path d='M11 10.5v11M21 10.5v11M11 16h10' stroke='%231a0f00' stroke-width='2.6' stroke-linecap='round'/></svg>">
 <script>document.documentElement.classList.add(matchMedia("(prefers-reduced-motion: reduce)").matches?"calm":"fx")</script>
 <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/home.css?v=20261224f">
+<link rel="stylesheet" href="assets/home.css?v=20261224g">
 </head>
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
@@ -24,7 +24,7 @@
 
 <header class="nav" id="nav">
   <a class="brand" href="#home" aria-label="Hex Oryx, top of page"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="a" d="M16 2l12.12 7v14L16 30 3.88 23V9z"/><path class="b" d="M11 10.5v11M21 10.5v11M11 16h10"/></svg><span>Hex Oryx</span></a>
-  <nav class="pill" aria-label="Sections"><i></i><a href="#home">Home</a><a href="#inside">Inside</a><a href="#apps">Apps</a><a href="#choose">Choose</a><a href="#faq">FAQ</a></nav>
+  <nav class="pill" aria-label="Sections"><i></i><a href="#home">Home</a><a href="#inside">Inside</a><a href="#apps">Apps</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
   <a class="contact" href="#contact">Contact</a>
 </header>
 
@@ -57,11 +57,16 @@
   <ul class="cards"></ul>
 </section>
 
-<section class="choose" id="choose">
-  <div class="glow"><div class="slot"></div><div class="slot"></div><div class="slot"></div></div>
-  <h2 class="disp lines"><span><b>Pick <em>3</em> things</b></span><span><b>you want</b></span><span><b>to do</b></span></h2>
-  <div class="thumbs"></div>
-  <div class="answer"><p aria-live="polite"></p><div class="acts"></div></div>
+<section class="feat" id="features">
+  <div class="show">
+    <div class="tell">
+      <h2 class="disp lines"><span><b>What each</b></span><span><b>app does</b></span></h2>
+      <div class="which" role="group" aria-label="Choose an app"></div>
+      <ul class="list"></ul>
+      <div class="acts"></div>
+    </div>
+    <div class="glow" aria-hidden="true"><span class="ph"></span></div>
+  </div>
 </section>
 
 <section class="promise" id="about">
@@ -91,9 +96,9 @@
   <div class="giant disp" aria-hidden="true">Hex Oryx</div>
   <p class="fine">© <span class="yr">2026</span> Hex Oryx. All rights reserved.</p>
 </footer>
-<noscript><style>#gl,#intro,.hero,.inside,#inFront,.choose{display:none}.shop{padding-top:120px}.lines b,.up{transform:none!important;opacity:1!important}</style><p style="padding:24px"><a href="apps/wordwick/index.html">WordWick</a> <a href="apps/coin-nest/index.html">Coin Nest</a></p></noscript>
-<script src="assets/apps.js?v=20261224f"></script>
+<noscript><style>#gl,#intro,.hero,.inside,#inFront,.feat{display:none}.shop{padding-top:120px}.lines b,.up{transform:none!important;opacity:1!important}</style><p style="padding:24px"><a href="apps/wordwick/index.html">WordWick</a> <a href="apps/coin-nest/index.html">Coin Nest</a></p></noscript>
+<script src="assets/apps.js?v=20261224g"></script>
 <script src="assets/vendor/three-r160.js"></script>
-<script src="assets/home.js?v=20261224f"></script>
+<script src="assets/home.js?v=20261224g"></script>
 </body>
 </html>
